@@ -1,0 +1,835 @@
+record_id,id,name,location,grade,title,join_date,last_working_day,reports_to,qualification_level,highest_qualification,major,university,all_qualifications,courses,major_teaching_field,other_certification,criteria,id_valid,name_duplicated,location_imputed,has_left,tenure_years,joined_after_term,n_qualifications,has_mba,teaching_field_imputed,teaching_discipline,courses_free_text,course_codes,n_courses,teaching_years,professional_years,has_professional_cert
+1,LT9210743,Jim Hunter,London,FA,Faculty,2010-08-29,,Abbas Houda,Masters,Master of Arts,International Affairs,American University of Beirut,"Bachelor of Science (Communications), Master of Arts (International Affairs), Master of Business Administration (Business Administration)","BUS2403 - Innovation & Entrepreneurship
+BUS2003 - Business and Commercial Law
+LSG2013 - Globalization, Media & Soc
+BUS1003 - Management and Leadership",Business Administration,"10+ Years Small Business Ownership, 10+ Years SME Consulting, 10+ Years Corporate/Vocational Business Training, 8 Years Teaching Experience",Industry & Teaching experience,True,False,False,False,6.01,False,3,True,False,General Business,False,BUS1003; BUS2003; BUS2403; LSG2013,4,8.0,10.0,False
+2,LT9001784,Jose Nadal,London,FA,Faculty,1999-08-19,,Abbas Houda,Masters,Master of Science,Business Info. Technology,University of Northumbria,"Bachelor of Arts (Finance), Certificate (Management Accounting), Master of Science (Business Info. Technology)","BUS4173 - Managerial Accounting II
+BUS4916 - Integrative Industry Project
+BUS4163 - Taxation
+BUS4133 - Managerial Accounting I",Business,"years of teaching experience: 17 years of professional/management experience: 7 Professional Certification: GCMA, ACMA",Certification,True,False,False,False,17.03,False,3,False,False,General Business,False,BUS4133; BUS4163; BUS4173; BUS4916,4,17.0,7.0,True
+3,LT9062955,Pierre Cornet,London,FA,Faculty,2007-04-08,,Abbas Houda,Masters,Master of Business Administration,Marketing,Griffith University,"Certificate (Educating/Teaching Adult), Associate Diploma (Business & Management), Master of Business Administration (Marketing), Bachelor of Commerce (Human Resources), Certificate (Applied Business)","BUS3903 - Contemporary Business
+BUS1303 - Marketing",Marketing and Strategic Management,"Years of teaching experience: 15
+Years of professional/management experience: 3",Industry & Teaching experience,True,False,False,False,9.4,False,5,True,False,Marketing,False,BUS1303; BUS3903,2,15.0,3.0,False
+4,,Sally Smith,London,FA,Faculty,2016-08-14,,Abbas Houda,Doctorate,PhD in HRM/ Organizational psychology,HRM/ Organizational Psychology,University of Swansea,"Bachelor(finance & Mgt), Masters(MBA & Masters in Business Management)","HRM, Organizational behaviour, Strategic Mgt, project mgt, Risk mgt",HRM,6 years professional experience + 6 years teaching and active researcher,Researcher,False,False,False,False,0.05,True,2,True,False,Human Resources,True,,0,6.0,6.0,False
+5,,Ned Shearer,London,Chair,Faculty,2016-08-14,,Tony Emmanuel,Doctorate,PhD in Economics and International Business,Economics and International Business,New York University,"Bachelor( Economics), Masters( Economics and International Business)","Micro and Macroeconomics, Statistics,Introduction to Business",Economics and International Business,1 year professional experience + 24 years teaching and active researcher. Curriculum Development and Accreditation background.,Researcher/Curriculum Development,False,False,False,False,0.05,True,2,False,False,Economics,True,,0,24.0,1.0,False
+6,LT9329000,Bill Lister,Liverpool,FA,Faculty,2015-08-10,,Abbas Houda,Doctorate,PhD,Business Administration,Swiss Management Center,"PhD (Business Administration), Master of Business Administration (Business Administration)","BUS3103 - Internat Busi Globalisation
+BUS1303 - Marketing
+BUS4543 - Quality Management Tools
+BUS2103 - Operations Management",Business Administration,,Industry & Teaching experience,True,False,False,False,1.06,False,2,True,True,General Business,False,BUS1303; BUS2103; BUS3103; BUS4543,4,,,False
+7,LT9308851,Phil Woodley,Liverpool,FA,Faculty,2015-03-08,,Abbas Houda,Masters,Masters,Health Administration,University of Ottawa,"Bachelor (Accounting & Finance), Masters (Health Administration), Post Degree Certificate (Finance), Post Graduate Certificate (Accounting & Finance), Post Degree Certificate (Training & HR Management)","BUS2403 - Innovation & Entrepreneurship
+BUS2303 - Financial Management
+BUS1303 - Marketing
+BUS2103 - Operations Management",Health Administration,,Industry & Teaching experience,True,False,False,False,1.48,False,5,False,True,Other,False,BUS1303; BUS2103; BUS2303; BUS2403,4,,,False
+8,LT9231337,Terry Hamilton,Liverpool,FA,Faculty,2011-08-14,,Abbas Houda,Doctorate,Doctorate in Business Admin,Business,Lyceum of The Philippines,"Bachelor of Science (Accountancy), Master of Management (Business Management), Certificate (Teaching), Doctorate in Business Admin (Business)","BUS4956 - Integrative Industry Project
+BUS3903 - Contemporary Business
+BUS1403 - Business Ethics and Corporate
+BUS4543 - Quality Management Tools",Business Management; Corporate Governance,11 years teaching experience,Industry & Teaching experience,True,False,False,False,5.05,False,4,False,False,Management,False,BUS1403; BUS3903; BUS4543; BUS4956,4,11.0,,False
+9,LT9280242,Raj Patel,Liverpool,FA,Faculty,2014-02-02,,Abbas Houda,Masters,Masters,Business,University of Newcastle,"Masters (Business), Bachelor (Hotel Management), Certificate (Training & Assessment Systems)","BUS3103 - Internat Busi Globalisation
+BUS2203 - Business Stats for Managers
+BUS2913 - Sustaining Cultural Identity",General Business / Hospitality,"7+ years Teaching/Corporate Training experience 10+ years Professional / Management experience across three industries - Hospitality, Banking, Teaching Certified Trainer",Industry & Teaching experience,True,False,False,False,2.58,False,3,False,False,Hospitality & Tourism,False,BUS2203; BUS2913; BUS3103,3,7.0,7.0,True
+10,LT9053151,Houda Musa,Liverpool,FA,Faculty,2011-03-20,,Abbas Houda,Bachelor,Bachelor of Applied Science,Business Adm (General),University College London,"Bachelor of Applied Science (Business Adm (General)), Higher Diploma (Business & Mgt (General))",BUS4956 - Integrative Industry Project,Business,"Taught 1 business course (1 semester)
+Have been doing shadowing and observation for a year now.",Industry & Teaching experience,True,False,False,False,5.45,False,2,False,False,General Business,False,BUS4956,1,,,False
+11,LT9305239,Ralph Mellor,Liverpool,FA,Faculty,2014-11-12,,Abbas Houda,Masters,Master of Science,Public Admin & Public Policy,University of London,Master of Science (Public Admin & Public Policy),"BUS4373 - Strategic HRM
+BUS3203 - Strat Mgt Busi Simulation",Business Administration and Strategy,18 years teaching experience in Higher Education. 17 years in senior professional roles in management.,Industry & Teaching experience,True,False,False,False,1.8,False,1,False,False,Management,False,BUS3203; BUS4373,2,18.0,17.0,False
+12,LT9330949,Max Patley,Liverpool,FA,Faculty,2015-09-27,,Abbas Houda,Doctorate,Doctorate,,Nagpur University,,"BUS4373 - Strategic HRM
+BUS3203 - Strat Mgt Busi Simulation",,,Industry & Teaching experience,True,False,False,False,0.93,False,0,False,False,,False,BUS3203; BUS4373,2,,,False
+13,LT9283220,Seth Ripperton,Liverpool,FA,Faculty,2014-08-17,,Abbas Houda,Doctorate,PhD,Commerce & Management Studies,Andhra University,"Masters (Business), Bachelor (Cost Accounting), PhD (Commerce & Management Studies)","BUS4956 - Integrative Industry Project
+BUS4533 - Int'l Quality Mgt System","Business Management, Human Resource Management, Marketing Management",13 plus years of teaching experience; 4 plus years of corporate experience,Industry & Teaching experience,True,False,False,False,2.04,False,3,False,False,Human Resources,False,BUS4533; BUS4956,2,13.0,4.0,False
+14,LT9278625,Jane Peters,Liverpool,FA,Faculty,2013-08-18,,Abbas Houda,Masters,Master of Business Administration,Business Administration,University of Ibadan,"Master of Business Administration (Business Administration), Bachelor (Business & Economics)","BUS3103 - Internat Busi Globalisation
+BUS1203 - Software Apps for Business
+BUS1303 - Marketing",Business,9 year work experience and one year and 6 months in teaching . ISW,Industry & Teaching experience,True,False,False,False,3.04,False,2,True,False,General Business,False,BUS1203; BUS1303; BUS3103,3,,9.0,False
+15,LT9000017,Ishraq Ali,Liverpool,FA,Faculty,2012-08-26,,Abbas Houda,Masters,Master of Business Administration,General Business Admin,University of Hull,"Master of Business Administration (General Business Admin), Bachelor of Science (Economics)","BUS2003 - Business and Commercial Law
+BUS2913 - Sustaining Cultural Identity",Masters (in : General Business Admin)& Bachelor ( in:Economics),"27 years of Business teaching experience in Higher Education Institutions; Teaching Excellence Award (twice); 8 years Professional Management Experience
+Train the Trainer
+ISW
+FDW
+ICDL",Industry & Teaching experience,True,False,False,False,4.01,False,2,True,False,Economics,False,BUS2003; BUS2913,2,27.0,8.0,False
+16,LT9001326,Jack Kloss,Liverpool,FA,Faculty,1997-08-14,,Abbas Houda,Masters,Master of Business Administration,Public Administration,University of Birmingham,"Bachelor of Arts (Business studies), Master of Business Administration (Public Administration), Post Graduate Certificate (Education), Bachelor of Arts (Applied Social Studies)","BUS3003 - Managing People &Organisations
+BUS1003 - Management and Leadership
+BUS1303 - Marketing",Business Administration,More than 17 years teaching experience,Industry & Teaching experience,True,False,False,False,19.05,False,4,True,False,General Business,False,BUS1003; BUS1303; BUS3003,3,17.0,,False
+17,LT9216378,Rob Nestor,Liverpool,FA,Faculty,2011-02-02,,Abbas Houda,Masters,Master of Business Administration,Business,University of KwaZulu-Natal,Master of Business Administration (Business),"BUS4143 - IFRS
+BUS4123 - Auditing
+BUS1503 - Accounting for Managers",Accounting/ General Business,"Chartered Secretary
+16 years industry experience
+20 years teaching experience",Industry & Teaching experience,True,False,False,False,5.58,False,1,True,False,Accounting & Finance,False,BUS1503; BUS4123; BUS4143,3,20.0,20.0,True
+18,LT9303928,Delroy Smith,Liverpool,FA,Faculty,2014-09-21,,Abbas Houda,Doctorate,PhD,Economics,University of Kerala,"Masters (Economics), Master of Philosophy (Economics), PhD (Economics)","BUS2203 - Business Stats for Managers
+BUS3003 - Managing People &Organisations
+BUS1403 - Business Ethics and Corporate
+BUS4513 - Strat Decisions with Mgt Sc",Economics; General Management,"Teaching Experience in Universities and Colleges - More than 15 years
+Professional Socio-economic research experience - 7 years",Researcher,True,False,False,False,1.94,False,3,False,False,Economics,False,BUS1403; BUS2203; BUS3003; BUS4513,4,,,False
+19,LT9251383,Harry Distel,Liverpool,FA,Faculty,2012-08-26,,Abbas Houda,Masters,Masters,Business Education,Friedrich-Schiller-University Jena,Masters (Business Education),"BUS2303 - Financial Management
+BUS3406 - Work Related Learning
+BUS4113 - Financial Accounting I","Business (Management, Finance, Accounting)",15 years teaching experience,Industry & Teaching experience,True,False,False,False,4.01,False,1,False,False,Accounting & Finance,False,BUS2303; BUS3406; BUS4113,3,15.0,,False
+20,LT9280999,Ludmilla Sirnov,Liverpool,FA,Adjunct Faculty,2015-08-23,2015-12-22,Abbas Houda,,,,,"Post Graduate Diploma (Political Science), Masters (International Relation), Diploma (Physical Education), Masters (Business Management)","BUS3903 - Contemporary Business
+BUS1403 - Business Ethics and Corporate",Business Administration/ Management,"15 years of professional work in education and business areas;
+5 years of teaching experience",Industry & Teaching experience,True,False,False,True,0.33,False,4,False,False,Management,False,BUS1403; BUS3903,2,5.0,15.0,False
+21,LT9305042,Imran Afridi,Liverpool,FA,Faculty,2014-10-12,,Abbas Houda,Doctorate,PhD,Finance,Mohammad Ali Jinnah University,"Master of Science (Finance), PhD (Finance)","BUS2203 - Business Stats for Managers
+BUS4153 - Financial Accounting II
+BUS1503 - Accounting for Managers","Business (Economics, Finance)",8+ Years University teaching experience + 3 Years practical banking experience + Part time training experience on various departments of Banks,Industry & Teaching experience,True,False,False,False,1.89,False,2,False,False,Accounting & Finance,False,BUS1503; BUS2203; BUS4153,3,8.0,,False
+22,LT9002264,Vish Singh,Liverpool,FA,Adjunct Faculty,2015-08-23,2015-12-22,,Masters,Master of Business Administration,Human Resource Management,Charles Sturt University,"Bachelor of Business Info. Systems (Business), Post Graduate Diploma (), Certificate (), Master of Business Administration (Human Resource Management)",,Human Resource Management,,Industry & Teaching experience,True,False,False,True,0.33,False,4,True,True,Human Resources,False,,0,,,False
+23,LT9329002,Mo Abdul,Liverpool,FA,Faculty,2015-08-09,,,Masters,Masters,Human Resource Management,University of Bolton,"Bachelor (Commerce), Masters (Human Resource Management), Masters (Marketing)",,Human Resource Management,,Industry & Teaching experience,True,False,False,False,1.06,False,3,False,True,Human Resources,False,,0,,,False
+24,,Kojo Mensah,Liverpool,FA,Faculty,2016-08-14,,Abbas Houda,Doctorate,PhD in Business Administration,Economics& Management,Jackson State University,"Bachelor( Economics & Sociology), Masters(Economics)","Operations Mgt, Economics, Financial institutions, Financial Mgt",Economics & Mgt,9 years professional experience + 17 years teaching,Industry & Teaching experience,False,False,False,False,0.05,True,2,True,False,Economics,True,,0,17.0,9.0,False
+25,,Fettoum Alli,Liverpool,FA,Faculty,2016-08-14,,Abbas Houda,Doctorate,PhD in Business Administration,Finance,University of Paris Sud 11,"Bachelor(Finance), Masters( international Finance and Networks Mgt and Economics)","Finance Accounting, Financial Mgt, Corporate Finance, Financial Markets.",Finance,3 years professional experience + 12 years teaching,Industry & Teaching experience,False,False,False,False,0.05,True,2,True,False,Accounting & Finance,True,,0,12.0,3.0,False
+26,LT9284483,Alvin Ryder,Manchester,FA,Faculty,2014-04-15,,Ian Varley,Masters,Master of Commerce,Commerce and Accounting,University of Delhi,"Bachelor (Law), Bachelor (Commerce), Master of Commerce (Commerce)","LSS2103 - Personal Finance
+BUS4163 - Taxation
+BUS4133 - Managerial Accounting I","Accounting & Finance, Investment Management , Business & Corporate Laws",28 years corporate experience. 8 years teaching experience as a full-time faculty and 18 years teaching exerience as a visiting faculty.,Industry & Teaching experience,True,False,False,False,2.38,False,3,False,False,Accounting & Finance,False,BUS4133; BUS4163; LSS2103,3,8.0,28.0,False
+27,LT9303960,Chris Kotler,Manchester,FA,Faculty,2014-09-22,,Ian Varley,Masters,Master of Business Administration,Executive MBA,RMIT University,"Bachelor (Psychology), Master of Business Administration (Executive MBA), Post Graduate Diploma (Business studies)","BUS3406 - Work Related Learning
+BUS2003 - Business and Commercial Law
+LSS2103 - Personal Finance","Law, Business Administration","Admitted to the Bar of British Columbia, Canada, licensed to practice law. Graduate Certification in Tertiary Teaching and Learning, 9 years teaching experience",Certification,True,False,False,False,1.94,False,3,True,False,Law,False,BUS2003; BUS3406; LSS2103,3,9.0,,True
+28,LT9299279,Merlyn Fernandes,Manchester,FA,Faculty,2014-08-17,,Ian Varley,Masters,Master of Business Administration,Human Resource Management,Bharathiar University,"Master of Business Administration (Human Resource Management), Bachelor of Business Admin. (Business Administration)","BUS3003 - Managing People &Organisations
+BUS3406 - Work Related Learning
+BUS1303 - Marketing","Management, HRM&Marketing",Certified Hospitality Educator(American Hotleirs and Lodging Association) 6+years experience in Higher education in UAE. 7years experience in Corporate HR and media marketing.,Industry & Teaching experience,True,False,False,False,2.04,False,2,True,False,Human Resources,False,BUS1303; BUS3003; BUS3406,3,,7.0,True
+29,LT9304864,Justina Kelly,Manchester,FA,Faculty,2014-09-28,,Ian Varley,Doctorate,PhD,Psychology,University of Kerala,"Certificate (Project Management), Masters (Business), Masters (Psychology), Bachelor (Psychology), PhD (Psychology)","LSS2533 - Research Methods
+BUS3406 - Work Related Learning
+BUS1203 - Software Apps for Business
+BUS3203 - Strat Mgt Busi Simulation",Business Administration,"PMP certified, FDP IIM ahmedabad, BSI middle east ISO trained, 15 years teaching experience",Industry & Teaching experience,True,False,False,False,1.92,False,5,False,False,General Business,False,BUS1203; BUS3203; BUS3406; LSS2533,4,15.0,,True
+30,LT9305872,Mariam Ahmed,Manchester,FA,Faculty,2015-01-18,,Ian Varley,Masters,Master of Commerce,Labor Management,SNDT Women's University,"Bachelor (Commerce), Bachelor of Education (Education), Master of Commerce (Labor Management)","LSM1003 - Applied Mathematics
+BUS3406 - Work Related Learning
+BUS1103 - Economics for Managers",Labor Management,,Industry & Teaching experience,True,False,False,False,1.62,False,3,False,True,Management,False,BUS1103; BUS3406; LSM1003,3,,,False
+31,LT9281224,Donald West,Manchester,FA,Faculty,2013-11-04,,Ian Varley,Masters,Masters,International Business,University of Wollongong,"Bachelor (Educational Studies), Certificate (Educational Studies), Masters (International Business), Post Graduate Diploma (Executive Human Resources Mgt)","LSS2533 - Research Methods
+BUS3903 - Contemporary Business
+BUS3406 - Work Related Learning
+BUS1203 - Software Apps for Business",Business Administration/HRM,"TAFE Certificate IV in Training and Assessment, IC3,
+BTEC Advanced Professional Diploma in Executive HRM, Cert. in Advanced Classroom Assessment, Professional Teachers' Certificate.
+More than 7 years teaching experience",Industry & Teaching experience,True,False,False,False,2.82,False,4,False,False,Human Resources,False,BUS1203; BUS3406; BUS3903; LSS2533,4,7.0,,True
+32,LT9237572,Richard Baynor,Manchester,FA,Faculty,2012-03-11,,Ian Varley,Masters,Master of Business Administration,Business Administration,Loyola University of Chicago,"Graduate Certificate (Teaching & Learning), Bachelor of Arts (Social Science), Master of Business Administration (Business Administration)","LSM1003 - Applied Mathematics
+BUS1103 - Economics for Managers
+BUS1403 - Business Ethics and Corporate","Finance, Economics & International Business","Graduate Certificate in Teaching and Learning,
+Kaplan & Norton Balanced Scorecard Certificate in Strategy Management and Implementation",Industry & Teaching experience,True,False,False,False,4.47,False,3,True,False,Accounting & Finance,False,BUS1103; BUS1403; LSM1003,3,,,True
+33,LT9251121,Juila Demetris,Manchester,FA,Faculty,2012-08-26,,Ian Varley,Masters,Master of Business Administration,Leadership & Management,Brenau University,"Associate in Arts (Business), Bachelor of Arts (French), Master of Business Administration (Leadership & Management)","BUS2403 - Innovation & Entrepreneurship
+BUS3406 - Work Related Learning
+BUS4573 - Advanced Strategic Management
+CSD2023 - Intermediate Risk Management
+CSD2102 - Customs Admin Proj I",Business Administration - Leadership,"Certificate in Islamic Finance, 9 years teaching experience",Industry & Teaching experience,True,False,False,False,4.01,False,3,True,False,Management,False,BUS2403; BUS3406; BUS4573; CSD2023; CSD2102,5,9.0,,True
+34,LT9251119,Rick Salter,Manchester,FA,Faculty,2012-08-26,,Ian Varley,Doctorate,PhD,Commerce,University of South Africa,"PhD (Commerce), Bachelor (Business Economics), Post Graduate Diploma (Education), Masters (Commerce)","BUS3103 - Internat Busi Globalisation
+LSM1003 - Applied Mathematics
+BUS2103 - Operations Management",Business Administration/ Supply Chain management,14 years teaching experience,Industry & Teaching experience,True,False,False,False,4.01,False,4,False,False,Management,False,BUS2103; BUS3103; LSM1003,3,14.0,,False
+35,LT9284377,Jake Fisher,Manchester,FA,Faculty,2014-04-06,,Ian Varley,Masters,Master of Business Administration,Business Management,University of Warwick,"Bachelor of Science (Business studies), Master of Business Administration (Business Management)","BUS2933 - Macroeconomics
+LSS2103 - Personal Finance","Internal Business, Strategy, Marketing",Industry experience - 10 years Teaching experience 5 years.,Industry & Teaching experience,True,False,False,False,2.4,False,2,True,False,Marketing,False,BUS2933; LSS2103,2,5.0,10.0,False
+36,LT9285255,Claudette Pierce,Manchester,FA,Faculty,2014-06-01,,Ian Varley,Masters,Master of Business Administration,Management,University of Keele,"Master of Business Administration (Management), PGC in Education (Education), Bachelor of Arts (Asso.of Accounting Technicians)","BUS3103 - Internat Busi Globalisation
+BUS2403 - Innovation & Entrepreneurship",Business management,"25 years teaching experience, Post Graduate Cerificate in Educatiion (UK), Member of Higher Education Academy",Industry & Teaching experience,True,False,False,False,2.25,False,3,True,False,Management,False,BUS2403; BUS3103,2,25.0,,False
+37,LT9216320,Mark Morrow,Manchester,FA,Faculty,2011-01-30,,Ian Varley,Masters,Masters,International Marketing,Syddansk University,"Masters (International Marketing), Bachelor (Business)","BUS4533 - Int'l Quality Mgt System
+BUS3406 - Work Related Learning
+BUS1203 - Software Apps for Business
+BUS1303 - Marketing",International Marketing,17 years teaching experience,Industry & Teaching experience,True,False,False,False,5.59,False,2,False,False,Marketing,False,BUS1203; BUS1303; BUS3406; BUS4533,4,17.0,,False
+38,LT9254788,Piers Southley,Manchester,FA,Faculty,2012-09-12,,Ian Varley,Masters,Master of Business Administration,International Management,Thunderbird School.ofGlobal Mgmt.,"Bachelor (International Business), Master of Business Administration (International Management)","LSH2203 - Critical Thinking
+BUS4563 - Strategic Marketing Management
+BUS3203 - Strat Mgt Busi Simulation",International Management and International Brand Management,11 years teaching experience and 20 years industry experience,Industry & Teaching experience,True,False,False,False,3.97,False,2,True,False,Management,False,BUS3203; BUS4563; LSH2203,3,11.0,20.0,False
+39,LT9211421,Malik Owabare,Manchester,FA,Faculty,2011-09-01,,Ian Varley,Doctorate,PhD,eBusiness Policy Development,De Montfort University,"Post Graduate Diploma (Management Science), Bachelor (Economics), Masters (Business Management), PhD (eBusiness Policy Development)","BUS2303 - Financial Management
+CSD2033 - International Conventions
+BUS3406 - Work Related Learning
+BSD2067 - Business Work Placement
+BUS2103 - Operations Management",E-Business/ Management,9+ years of teaching experience,Industry & Teaching experience,True,False,False,False,5.0,False,4,False,False,Information Systems,False,BSD2067; BUS2103; BUS2303; BUS3406; CSD2033,5,9.0,,False
+40,LT9003154,Roger Watkins,Manchester,FA,Faculty,2013-11-04,,Ian Varley,Masters,Masters in Quality Management,Quality Management,University of Wollongong,"Masters in Quality Management (Quality Management), Bachelor of Arts (Psychology)","BUS4583 - ISO Standards and Excellence
+LSH2203 - Critical Thinking
+BUS3406 - Work Related Learning",Quality Management,"EFQM ISO 9001 Internal Auditor, EFQM ISO 9001 External Auditor, 24 years teaching experience",Industry & Teaching experience,True,False,False,False,2.82,False,2,False,False,Management,False,BUS3406; BUS4583; LSH2203,3,24.0,,False
+41,LT9210954,Boris Meadows,Manchester,FA,Faculty,2010-08-29,,Ian Varley,Doctorate,PhD,Professional Studies,Middlesex University,"PhD (Professional Studies), Master of Business Administration (Business Administration), Bachelor (Finance)","BUS2203 - Business Stats for Managers
+BUS3406 - Work Related Learning
+BUS4243 - International Trade & Finance
+BUS1503 - Accounting for Managers",Strategic Organizational Development/ Financial Management,12+ years teaching experience,Industry & Teaching experience,True,False,False,False,6.01,False,3,True,False,Accounting & Finance,False,BUS1503; BUS2203; BUS3406; BUS4243,4,12.0,,False
+42,LT9001556,Max Rogers,Manchester,FA,Faculty,1998-08-25,2015-12-17,Ian Varley,Masters,Master of Business Administration,Business Administration,Aston University,"Master of Business Administration (Business Administration), Bachelor of Arts (Humanities), Post Graduate Certificate (Education)","BUS3003 - Managing People &Organisations
+BUS3406 - Work Related Learning
+BUS1003- Management and Leadership","Strategic Management, Leadership Human Resources","PGCE, FAHE, CELTA
+25 years teaching Experience Profesional Certification Member of the Institute of Leadership and Management",Certification,True,False,False,True,17.31,False,3,True,False,Human Resources,False,BUS1003; BUS3003; BUS3406,3,25.0,,True
+43,LT9299139,Maurice Hedwell,Manchester,FA,Faculty,2014-08-28,,Ian Varley,Masters,Master of Business Administration,Accounting & Finance,University of East London,"Post Graduate Diploma (Business), Master of Business Administration (Accounting & Finance), Master of Arts (Leadership & Management), Post Degree Certificate (Education)","BUS2303 - Financial Management
+BUS3406 - Work Related Learning
+BUS4113 - Financial Accounting I
+BUS4223 - Retail Finance and Banking",Maurice Hedwell,"MA - Management and Leadership Practice; MBA Accounting and Finance ; PGCE (PCET); B Ed - Business Education21 years teaching experience; Member - Institute for Learning (UK); CPA II and CPS III professional qualifications; Certificate IV in Training and Assessment (Australia); V1, Certificate 4 Conducting Internal Quality Assurance of Assessment Process (OCR); A1 - Assessor qualification (Edexcel UK)",Industry & Teaching experience,True,False,False,False,2.01,False,4,True,False,Other,False,BUS2303; BUS3406; BUS4113; BUS4223,4,21.0,,True
+44,LT9284356,Fiona Newby,Manchester,FA,Faculty,2014-04-01,,Ian Varley,Masters,Master of Business Administration,Business Administration,University of Calicut,"Bachelor of Commerce (Commerce), Master of Business Administration (Business Administration)","BUS3406 - Work Related Learning
+LSS2103 - Personal Finance
+BUS1503 - Accounting for Managers","Marketing Management, Accounting, HR","Edexcel (UK) Professional Certificate in Planning and Delivering Vocational Qualifications, UGC NET (India), (9+ years experience in Institutional Marketing, Corporate Training and Academic Teaching",Industry & Teaching experience,True,False,False,False,2.42,False,2,True,False,Accounting & Finance,False,BUS1503; BUS3406; LSS2103,3,,,True
+45,LT9276009,Amanda Hobson,Manchester,FA,Faculty,2013-08-18,,Ian Varley,Doctorate,PhD,Business Management,University of the Sunshine Coast,"PhD (Business Management), Post Graduate Certificate (Education), Master of Business Administration (Business), Bachelor of Arts (Geography)","BUS2203 - Business Stats for Managers
+BUS2303 - Financial Management
+BUS3003 - Managing People &Organisations
+BUS3406 - Work Related Learning
+BSD1243 - Retail Operations",Economics/ Business Administration,"PGCE,
+11 years teaching experience",Industry & Teaching experience,True,True,False,False,3.04,False,4,True,False,Economics,False,BSD1243; BUS2203; BUS2303; BUS3003; BUS3406,5,11.0,,True
+46,LT9004065,Amanda Hobson,Manchester,FA,Faculty,2002-09-16,,Ian Varley,Doctorate,Doctorate in Marketing,Marketing,University of Westminster,"Master of Business Administration (Business Administration), Diploma (Business & Office Practice), Doctorate in Marketing (Marketing), Bachelor of English Language (Language & Literature)","CSD1023 - The Crime of Smuggling
+BUS4563 - Strategic Marketing Management
+CSD2152 - Customs Admin Proj II
+BUS3406 - Work Related Learning
+BSD2067 - Business Work Placement
+BUS1303 - Marketing",Business Administration/; Marketing,"ICDL
+IRB
+Instructional Skills Workshops (ISW)
+Blended-online Instructor Training
+23 years teaching Experience
+3 years Industry Experience",Industry & Teaching experience,True,True,True,False,13.96,False,4,True,False,Marketing,False,BSD2067; BUS1303; BUS3406; BUS4563; CSD1023; CSD2152,6,3.0,3.0,False
+47,LT9302314,Bilal Khalid,Manchester,FA,Faculty,2014-08-31,,Ian Varley,Masters,Master of Commerce,Financial Management,University of Johannesburg,"Master of Commerce (Financial Management), Bachelor of Arts (Financial Management Science), Bachelor (Investment Management)","BUS4183 - Corporate Finance
+LSM1003 - Applied Mathematics
+BUS4213 - Financial Quantitative Methods
+BUS3406 - Work Related Learning
+BUS4233 - Financial Assets and Markets
+BUS4513 - Strat Decisions with Mgt Sc",Business Administration/Finance and Investment Management,6 years teaching experience,Industry & Teaching experience,True,False,True,False,2.0,False,3,False,False,Accounting & Finance,False,BUS3406; BUS4183; BUS4213; BUS4233; BUS4513; LSM1003,6,6.0,,False
+48,LT9000673,Akbar Khan,Manchester,FA,Faculty,1995-08-14,,Ian Varley,Masters,Masters in Engineering,Oper. Resch. & Mgt. Info. Sys.,University of Toronto,"Bachelor of Science (Industrial Engineering), Masters in Engineering (Oper. Resch. & Mgt. Info. Sys.)",,Management Science,"29 years teaching experience, ISO 9001: 2008 Internal Auditor, Project Management Professional Certification",Certification,True,False,True,False,21.05,False,2,False,False,Management,False,,0,29.0,,True
+49,LT9308377,Soriyya Khan,Manchester,FA,Faculty,2015-02-18,,Ian Varley,Masters,Master of Business Administration,Financial Management,University of Hull,"Certificate (), Master of Business Administration (Financial Management), A Level (), Post Degree Certificate (Research Methods), Bachelor of Arts (Economics)","LSS2533 - Research Methods
+BUS3903 - Contemporary Business
+BUS3406 - Work Related Learning
+LSS2103 - Personal Finance",Financial Management,,Industry & Teaching experience,True,False,True,False,1.53,False,5,True,True,Accounting & Finance,False,BUS3406; BUS3903; LSS2103; LSS2533,4,,,False
+50,,Bobby Mc Pherson,Liverpool,FA,Faculty,2016-08-14,,Abbas Houda,Doctorate,PhD in Economics,Economics,Michigan State University,"Bachelor(Economics), Masters( Economics)","Micro and Macro Economics, Monetary Theory, Analysis and Finance",Economics,28 years professional experience + 3 years teaching,Industry & Teaching experience,False,False,True,False,0.05,True,2,False,False,Economics,True,,0,3.0,28.0,False
+51,,Natasha Mc Vey,Manchester,FA,Faculty,2016-08-14,,Ian Varley,Doctorate,PhD in Economics,Economics,University of Nebraska,"Bachelor(Economics), Masters( Economics)","Micro and Macro Economics, Business Stastics, Money and Banking",Economics,5 years professional experience + 9 years teaching,Industry & Teaching experience,False,False,True,False,0.05,True,2,False,False,Economics,True,,0,9.0,5.0,False
+52,,Roxanne Middleditch,Manchester,FA,Faculty,2016-08-14,,Ian Varley,Doctorate,PhD in Business Administration,HRM and tourism,Girne American University,"Bachelor (international Relations), Masters( International Relations & Marketing)","HRM, International Business, TQM, Service Quality","HRM, Quality and Tourism",5 years professional experience +15 years teaching and active researcher,Researcher,False,False,True,False,0.05,True,2,True,False,Human Resources,True,,0,15.0,5.0,False
+53,,Zak Piper,Manchester,FA,Faculty,2016-08-14,,Ian Varley,Doctorate,PhD,Managerial Economics/ Business Strategy,National University of Singapore,"Bachelor( International Business and Asian Studies), Masters( International Business/ Economics)","International Business, Innovation, strategic Mgt, Supply chain, International Business Law","Strategic Mgt, Supply chain, Innovation, Marketing",5 years professional experience + 8 years teaching and active researcher,Researcher,False,False,True,False,0.05,True,2,False,False,Marketing,True,,0,8.0,5.0,False
+54,,June Rayner,Manchester,FA,Faculty,2016-08-14,,Ian Varley,Doctorate,PhD in Business Administration,Management,Nova Southeastern University,"Bachelor( Economics), Masters(Finance)",Finance and Mgt courses,Finance and Management,12 years Professional experience+ 9 years teaching,Industry & Teaching experience,False,False,True,False,0.05,True,2,True,False,Accounting & Finance,True,,0,9.0,12.0,False
+55,,Sophia Spicer,Manchester,FA,Faculty,2016-08-14,,Ian Varley,Doctorate,PhD,Finance and Islamic Banking & Finance,International Islamic University,"Bachelor(insurance), Masters( Islamic Law/ Jurisprudence)","Islamic Risk Mgt, Islamic Insurance, Islamic Finance",Islamic Finance and Islamic law,7 years Teaching Experience + active researcher,Researcher,False,False,True,False,0.05,True,2,False,False,Accounting & Finance,True,,0,7.0,,False
+56,,Zoe Spencer,Manchester,FA,Faculty,2016-08-14,,Ian Varley,Doctorate,PhD,E-Business,University of Salento,"Bachelor( Accounting), Masters( Accounting)","E-Business, International Business, Strategic Mgt",E-Business/ Management,8 years Professional experience+ 5 years teaching,Industry & Teaching experience,False,False,True,False,0.05,True,2,False,False,Information Systems,True,,0,5.0,8.0,False
+57,,Lorenzo Spoto,Manchester,FA,Faculty,2016-08-14,,Ian Varley,Doctorate,PhD in Economic Sciences,Economics Sciences,PaulCezannel University,"Bachelor( Business Administration and Marketing), Masters( Economic Sciences)","Managerial Economics, Economics",Economics,10 years professional experience + 5 years teaching,Industry & Teaching experience,False,False,True,False,0.05,True,2,True,False,Economics,True,,0,5.0,10.0,False
+58,,Richard Terry,Manchester,FA,Faculty,2016-08-14,,Ian Varley,Doctorate,PhD,Financial Economics,University of Paris 1 Pantheon-Sorbonne,Bachelor( Finance) Masters( Industrial Strategy and Money Finance and Banking,"Financial Derivatives, Financial Mgt, Corporate Finance, Financial Markets.",Finance and Islamic Finance,"14 years professional experience + 20 years teaching and Curriculum development. Certifications- Certified Islamic Finance Expert, Certificate Takaful Professional, Certificate in Supply chain",Certification/Curriculum Development,False,False,True,False,0.05,True,1,False,False,Accounting & Finance,True,,0,20.0,14.0,True
+59,,Fawne Vidler,Manchester,FA,Faculty,2016-08-14,,Ian Varley,Doctorate,PhD in education and Human Resources Studies,HRM and Strategic Mgt,Colorado State University,"Bachelor( Electrical Engineering), Masters( Electrical Engineering)","Quality Mgt, HRM Innovation Strategies, Organizational behaviour","HRM, Quality and Innovation and Entrepreneurship",8 years Professional experience + 10 years teaching and active researcher,Researcher,False,False,True,False,0.05,True,2,False,False,Human Resources,True,,0,10.0,8.0,False
+60,LT9305756,Vanessa Federica,Bristol,FA,Faculty,2015-01-05,,Daphne Keaton,Masters,Master of Science,Taxation,University of Central Florida,Master of Science (Taxation),"BUS4143 - IFRS
+BUS3406 - Work Related Learning
+BUS4123 - Auditing
+BUS4163 - Taxation
+BUS3203 - Strat Mgt Busi Simulation",Taxation,,Industry & Teaching experience,True,False,False,False,1.65,False,1,False,True,Accounting & Finance,False,BUS3203; BUS3406; BUS4123; BUS4143; BUS4163,5,,,False
+61,LT9308852,Bernadette Winder,Bristol,FA,Faculty,2015-03-08,,Daphne Keaton,Masters,Master of Science,Strategic Management,Dublin Institute of Technology,"Bachelor of Arts (European Business Studies), Master of Science (Strategic Management)","BUS3003 - Managing People &Organisations
+BUS4533 - Int'l Quality Mgt System
+BUS4573 - Advanced Strategic Management
+BUS4373 - Strategic HRM",Strategic Management,,Industry & Teaching experience,True,False,False,False,1.48,False,2,False,True,Management,False,BUS3003; BUS4373; BUS4533; BUS4573,4,,,False
+62,LT9251132,Michelle Frimpong,Bristol,FA,Faculty,2012-08-26,,Daphne Keaton,Masters,Master of Business Administration,Business Administration,University of Iowa,"Bachelor (Chemical Engineering), Master of Business Administration (Business Administration)","BUS3406 - Work Related Learning
+BUS1203 - Software Apps for Business
+BSD2067 - Business Work Placement
+BUS4543 - Quality Management Tools
+BUS2103 - Operations Management",Business Administration,,Industry & Teaching experience,True,False,False,False,4.01,False,2,True,True,General Business,False,BSD2067; BUS1203; BUS2103; BUS3406; BUS4543,5,,,False
+63,LT9305962,Melvin Agyei,Bristol,FA,Faculty,2015-01-19,,Daphne Keaton,Masters,Master of Business Administration,Business Administration,University of Phoenix,"Bachelor of Science (Radio and Television Arts), Master of Business Administration (Business Administration)","BUS3406 - Work Related Learning
+BSD1223 - Marketing Principles
+BUS1303 - Marketing",Business Administration,,Industry & Teaching experience,True,False,False,False,1.62,False,2,True,True,General Business,False,BSD1223; BUS1303; BUS3406,3,,,False
+64,LT9299170,Lily Craig-Hallam,Bristol,FA,Faculty,2014-08-17,,Daphne Keaton,Masters,Master of Arts,European Business Studies,University of Ulster,Master of Arts (European Business Studies),"BUS2403 - Innovation & Entrepreneurship
+BUS3903 - Contemporary Business",European Business Studies,,Industry & Teaching experience,True,False,False,False,2.04,False,1,False,True,General Business,False,BUS2403; BUS3903,2,,,False
+65,LT9259292,Kaya Gibbs,Bristol,FA,Faculty,2014-08-17,,Daphne Keaton,Masters,Master of Business Administration,Business Administration,Concordia University,"Bachelor of Engineering (), Master of Business Administration (Business Administration)","BUS2203 - Business Stats for Managers
+BUS3406 - Work Related Learning
+BSD2067 - Business Work Placement
+BUS1503 - Accounting for Managers
+LSH2113 - Foundations of Leadership",Business Administration,,Industry & Teaching experience,True,False,False,False,2.04,False,2,True,True,General Business,False,BSD2067; BUS1503; BUS2203; BUS3406; LSH2113,5,,,False
+66,LT9276937,Deepy Gurung,Bristol,FA,Faculty,2013-08-18,,Daphne Keaton,Masters,Masters,Intl Law and Intl Relations,University of New South Wales,"Graduate Diploma (Education), Certificate (Training & Assessment Systems), Bachelor of Business (Marketing), Masters (Intl Law and Intl Relations)","BUS2003 - Business and Commercial Law
+LSH2113 -",Intl Law and Intl Relations,,Industry & Teaching experience,True,False,False,False,3.04,False,4,False,True,Law,False,BUS2003; LSH2113,2,,,False
+67,LT9301620,Tiech Shay,Bristol,FA,Faculty,2014-08-24,,Daphne Keaton,Masters,Master of Business Administration,Business Administration,De la Salle University,Master of Business Administration (Business Administration),"BUS4183 - Corporate Finance
+BUS4213 - Financial Quantitative Methods
+BUS4153 - Financial Accounting II
+BSD2043 - Practical Accounting",Business Administration,,Industry & Teaching experience,True,False,False,False,2.02,False,1,True,True,General Business,False,BSD2043; BUS4153; BUS4183; BUS4213,4,,,False
+68,LT9211589,Chloe Watson,Bristol,FA,Faculty,2015-02-22,,Daphne Keaton,Masters,Master of Business Administration,Business,"University of Wales, Cardiff","Master of Business Administration (Business), Bachelor (Science)","BUS1003 - Management and Leadership
+BUS1303 - Marketing",Business,,Industry & Teaching experience,True,False,False,False,1.52,False,2,True,True,General Business,False,BUS1003; BUS1303,2,,,False
+69,LT9216404,Clare Allsop,Bristol,FA,Faculty,2011-01-30,,Daphne Keaton,Masters,Master of Business Administration,General Management,University of Wollongong,Master of Business Administration (General Management),"BUS3103 - Internat Busi Globalisation
+BUS4563 - Strategic Marketing Management
+BUS1403 - Business Ethics and Corporate",Business Administration,years of teaching experience: 15 years of professional/management experience: 9,Industry & Teaching experience,True,False,False,False,5.59,False,1,True,False,General Business,False,BUS1403; BUS3103; BUS4563,3,15.0,9.0,False
+70,LT9012184,Lara Burgess,Bristol,FA,Faculty,2014-09-14,,Daphne Keaton,Masters,Executive MBA,Strategic Management,Massachusetts Institute of Technolgy,"Bachelor of Science (Computing), Executive MBA (Strategic Management)","BSD2263 - Socially Responsible Retailing
+BSD2023 - Software Applications II
+BSD2252 - Retailing Project II
+BUS1203 - Software Apps for Business",Strategic Management,,Industry & Teaching experience,True,False,False,False,1.96,False,2,True,True,Management,False,BSD2023; BSD2252; BSD2263; BUS1203,4,,,False
+71,LT9305841,Theresia Evans,Bristol,FA,Faculty,2015-01-04,,Daphne Keaton,Doctorate,PhD,Banking,Alagappa University,"Master of Business Administration (Finance), Bachelor of Commerce (Commerce), Master of Philosophy (Management), PhD (Banking)","BUS4223 - Retail Finance and Banking
+BUS4916 - Integrative Industry Project
+BUS4133 - Managerial Accounting I
+BUS4263 - Corp Finance and Banking",Banking,,Industry & Teaching experience,True,False,False,False,1.66,False,4,True,True,Accounting & Finance,False,BUS4133; BUS4223; BUS4263; BUS4916,4,,,False
+72,LT9252175,Falone Minsende,Bristol,FA,Faculty,2012-08-26,,Daphne Keaton,Doctorate,PhD,Human Resource Management,University of Southern Mississippi,"PhD (Human Resource Management), Master of Science (Industrial Technology)","BUS4583 - ISO Standards and Excellence
+BUS4956 - Integrative Industry Project
+BUS3003 - Managing People &Organisations
+BUS3406 - Work Related Learning
+BUS4513 - Strat Decisions with Mgt Sc
+BSD2067 - Business Work Placement",Human Resources Management,years of teaching experience: 10 years of professional/management experience: 3,Industry & Teaching experience,True,False,False,False,4.01,False,2,False,False,Human Resources,False,BSD2067; BUS3003; BUS3406; BUS4513; BUS4583; BUS4956,6,10.0,3.0,False
+73,LT9304807,Charlote Garrod,Bristol,FA,Adjunct Faculty,2015-08-23,2015-12-22,Daphne Keaton,Masters,MBA,,Institute of Banking Studies & University of,"Bachelor (Computer Science), Masters (Banking)",BUS2303 - Financial Management,,,Industry & Teaching experience,True,False,False,True,0.33,False,2,True,False,,False,BUS2303,1,,,False
+74,LT9307988,Lyndon Johnson,Bristol,FA,Faculty,2015-02-08,,Daphne Keaton,Masters,Master of Business Administration,Business Administration,University of Karachi,"Master of Applied Science (Economics), Bachelor (Commerce), Master of Business Administration (Business Administration)","BUS3406 - Work Related Learning
+BUS4233 - Financial Assets and Markets
+LSS2103 - Personal Finance
+BSD2067 - Business Work Placement",Business Administration,,Industry & Teaching experience,True,False,False,False,1.56,False,3,True,True,General Business,False,BSD2067; BUS3406; BUS4233; LSS2103,4,,,False
+75,LT9214849,Jonathan Reid,Bristol,FA,Faculty,2011-08-21,,Daphne Keaton,Doctorate,PhD,Business,University of Western Sydney,"Diploma (Marketing), PhD (Business), Bachelor of Commerce (Tourism Management), Certificate (Training & Assessment Systems)","BUS3903 - Contemporary Business
+BUS3406 - Work Related Learning
+BSD2222 - Retailing Project I
+BUS2913 - Sustaining Cultural Identity",Management/ Tourism Management,years of teaching experience: 8years of professional/management experience: 3,Industry & Teaching experience,True,False,False,False,5.03,False,4,False,False,Hospitality & Tourism,False,BSD2222; BUS2913; BUS3406; BUS3903,4,8.0,3.0,False
+76,LT9331060,Roshene Showers,Bristol,FA,Faculty,2015-09-27,,Daphne Keaton,Doctorate,Doctorate,,"Temple University School of Law, Philadelphia",,"BUS2003 - Business and Commercial Law
+BUS4233 - Financial Assets and Markets",,,Industry & Teaching experience,True,False,False,False,0.93,False,0,False,False,,False,BUS2003; BUS4233,2,,,False
+77,LT9100850,Carlon Weller,Bristol,FA,Faculty,2011-08-14,,Daphne Keaton,Masters,Master of Marketing,Marketing,University of Newcastle,"Bachelor of Business Admin. (Business Administration), Master of Marketing (Marketing)","BSD2263 - Socially Responsible Retailing
+BUS3406 - Work Related Learning
+BUS1403 - Business Ethics and Corporate
+BSD2067 - Business Work Placement",Marketing,years of teaching experience: 12 years of professional/management experience: 7,Industry & Teaching experience,True,False,False,False,5.05,False,2,True,False,Marketing,False,BSD2067; BSD2263; BUS1403; BUS3406,4,12.0,7.0,False
+78,LT9272822,Malilcah Williams,Bristol,FA,Faculty,2013-08-18,,Daphne Keaton,Doctorate,PhD,Business,Madurai Kamaraj University,"Bachelor (Business), PhD (Business), Masters (Business)","BSD1233 - Ethics in a Retail Environment
+BUS3003 - Managing People &Organisations
+BUS3903 - Contemporary Business",HR and General Business,14 years of teaching experience/1 year industry experience,Industry & Teaching experience,True,False,False,False,3.04,False,3,False,False,Human Resources,False,BSD1233; BUS3003; BUS3903,3,14.0,1.0,False
+79,LT9214746,Martin Mayock,Bristol,FA,Faculty,2010-10-03,,Daphne Keaton,Masters,Master of Business,Operation Management,University of Western Sydney,"Diploma (Bsn Adm-Transport & Logistics), Certificate (Occupational Health & Safety), Graduate Diploma (Vocational Education &Training), Master of Business (Operation Management), Certificate (Training & Assessment Systems), Bachelor of Commerce (Operation Management), Diploma (Marketing Management), Diploma (Assessment & Workplace Train.)","BSD2013 - Introduction to Human Resource
+BUS2103 - Operations Management
+BUS3203 - Strat Mgt Busi Simulation",Operations Management,years of teaching experience: 7 years of professional/management experience: 9,Industry & Teaching experience,True,False,False,False,5.91,False,8,False,False,Management,False,BSD2013; BUS2103; BUS3203,3,7.0,9.0,False
+80,LT9252098,John Neilis,Bristol,FA,Faculty,2012-08-26,,Daphne Keaton,Doctorate,PhD,Applied Business,Princeton University,"Bachelor (Accounting & Finance), Master of Business Administration (Accounting & Finance), PhD (Applied Business), Master of Philosophy (Commerce)","BUS4173 - Managerial Accounting II
+BUS4113 - Financial Accounting I
+LSS2103 - Personal Finance
+BUS1503 - Accounting for Managers",Applied Business,,Industry & Teaching experience,True,False,False,False,4.01,False,4,True,True,General Business,False,BUS1503; BUS4113; BUS4173; LSS2103,4,,,False
+81,LT9133995,Alison Goodchild,Bristol,FA,Faculty,2008-08-17,,Daphne Keaton,Masters,Master of Management,Management,Massey University,"Diploma (Business Administration), Bachelor of Science (Mathematics), Master of Management (Management)","BUS3103 - Internat Busi Globalisation
+BUS4313 - Empl Relations UAE Labour Law
+BUS4243 - International Trade & Finance",Intertnational Business and Strategic Management,5+ uyears of Industry Experience/10+ years of teaching experience,Industry & Teaching experience,True,False,False,False,8.04,False,3,True,False,Management,False,BUS3103; BUS4243; BUS4313,3,10.0,,False
+82,LT9258148,Jason Lee,Bristol,FA,Faculty,2013-02-10,,Kim Hughes,Masters,Master of Business Administration,Management,University of Miami,Master of Business Administration (Management),"BUS3103 - Internat Busi Globalisation
+BUS3903 - Contemporary Business","Management ,Strategy & Marketing","8 years teaching, 12 years global industry, Six Sigma, CELTA and marketing Certification",Certification,True,False,False,False,3.55,False,1,True,False,Marketing,False,BUS3103; BUS3903,2,8.0,12.0,True
+83,LT9303270,Caroline Hasted,Bristol,FA,Faculty,2014-09-04,,Kim Hughes,Masters,Master of Business Administration,Business Administration,Southern New Hampshire University,"Master of Business Administration (Business Administration), PhD (Business Administration)","BUS4583 - ISO Standards and Excellence
+BUS4573 - Advanced Strategic Management
+BUS4373 - Strategic HRM
+BUS4936 - Integrative Industry Project",Quality and Organizational Behavior,"4 years teaching, 20 years working in business",Industry & Teaching experience,True,False,False,False,1.99,False,2,True,False,Human Resources,False,BUS4373; BUS4573; BUS4583; BUS4936,4,4.0,20.0,False
+84,LT9252172,Lynsey Fowler,Bristol,FA,Faculty,2012-08-26,,Kim Hughes,Masters,Master of Law,Commericial & Corporate Law,Unversity College of London,"Bachelor (Law), Master of Law (Commericial & Corporate Law), Bachelor of Law (Law)","BUS2003 - Business and Commercial Law
+LSS2003 - Creating Your Future",Corporate and Commercial Law,"years of teaching experience: 8 years of professional/management experience: 12 Professional Certification: Certified Attorney, Certified Notary Public and Certified Conveyancer",Certification,True,False,False,False,4.01,False,3,False,False,Law,False,BUS2003; LSS2003,2,8.0,12.0,True
+85,LT9304439,Chris Josinlah,Bristol,FA,Faculty,2014-09-21,,Kim Hughes,Masters,Masters,Logistics Engineering,Korea Maritime University,"Bachelor (Economics), Post Graduate Diploma (Transportation Management), Masters (Finance), Masters (Logistics Engineering)","BUS4553 - Strategic Supply Chain Managem
+BUS3903 - Contemporary Business
+BUS4543 - Quality Management Tools
+BUS2103 - Operations Management","Operations Management, Quality","9+ years teaching, 10+ working in business",Industry & Teaching experience,True,False,False,False,1.94,False,4,False,False,Management,False,BUS2103; BUS3903; BUS4543; BUS4553,4,9.0,,False
+86,LT9001671,Steve Weaver,Bristol,FA,Faculty,1999-08-12,,Kim Hughes,Masters,Master of Business Administration,Business Administration,Heriot-Watt University,"Bachelor of Commerce (Commerce), Master of Business Administration (Business Administration)","BUS3003 - Managing People &Organisations
+BUS4373 - Strategic HRM
+BUS4353 - Int Human Resource Management
+BUS4323 - Career Development Planning",Business Administration,years of teaching experience: 34 years of professional/management experience: -,Industry & Teaching experience,True,False,False,False,17.05,False,2,True,False,General Business,False,BUS3003; BUS4323; BUS4353; BUS4373,4,34.0,34.0,False
+87,LT9101233,Gillian Taylor,Bristol,FA,Faculty,2009-08-26,,Kim Hughes,Masters,Master of Business Administration,Business Administration,Lebanese American University,"Master of Business Administration (Business Administration), Bachelor of Science (Nutrition & Dietetics)","BUS4533 - Int'l Quality Mgt System
+BUS1003 - Management and Leadership
+BUS2103 - Operations Management",Business Administration,"years of teaching experience: 14 years of professional/management experience: 2 , Six Sigma Green Belt",Industry & Teaching experience,True,False,False,False,7.01,False,2,True,False,General Business,False,BUS1003; BUS2103; BUS4533,3,14.0,2.0,False
+88,LT9307386,Charlotte Mckinley,Bristol,FA,Faculty,2015-02-01,,Kim Hughes,Masters,Master of Business Administration,Business Administration,University of Canberra,"Master of Business Administration (Business Administration), Bachelor (Vocational Education &Training), Graduate Certificate (Tourism Management)","BUS1003 - Management and Leadership
+BUS2913 - Sustaining Cultural Identity","Tourism, Marketing, Organisational Behaviour",16 years teaching experience/10+ years industry/5 years commercial training,Industry & Teaching experience,True,False,False,False,1.58,False,3,True,False,Human Resources,False,BUS1003; BUS2913,2,16.0,10.0,False
+89,LT9004552,Ummara Jamil,Bristol,FA,Faculty,2009-08-16,,Kim Hughes,Masters,Master of Philosophy,Adult Education,University of Glasgow,"Post Degree Certificate (Educating/Teaching Adult), Master of Philosophy (Adult Education), Bachelor of Arts (Business Management)","BUS2403 - Innovation & Entrepreneurship
+BUS1403 - Business Ethics and Corporate
+BUS1003 - Management and Leadership",General Management,years of teaching experience: 15 years of professional/management experience: 18 Professional Certification: ICDL,Certification,True,False,False,False,7.04,False,3,False,False,Management,False,BUS1003; BUS1403; BUS2403,3,15.0,18.0,True
+90,LT9301615,Tracey Poole,Bristol,FA,Trainee,2014-08-17,,Kim Hughes,Masters,Master of Business Administration,Business Administration,Glasgow Caledonian University,Master of Business Administration (Business Administration),BUS3003 - Managing People &Organisation,HR and General Business,"10+ years in industry, 4 years in Education",Industry & Teaching experience,True,False,False,False,2.04,False,1,True,False,Human Resources,False,BUS3003,1,,10.0,False
+91,LT9232564,Derryn Johnson,Bristol,FA,Faculty,2011-08-14,,Kim Hughes,Masters,MA in International Business,International Business,Vilnius University,MA in International Business (International Business),"BUS4563 - Strategic Marketing Management
+LSS2533 - Research Methods
+BUS4653 - International Marketing",Marketing and Strategy,"years of teaching experience: 7
+years of professional/management experience: 9 Professional Certification: Professional Trainer (CAP)",Certification,True,False,False,False,5.05,False,1,False,False,Marketing,False,BUS4563; BUS4653; LSS2533,3,7.0,9.0,True
+92,LT9000019,Elizabeth Ann Dean,Bristol,FA,Faculty,1989-08-12,,Kim Hughes,Masters,Master of Business Administration,Marketing,University of Leicester,"Master of Business Administration (Marketing), Bachelor of Business Admin. (Marketing)","BUS4113 - Financial Accounting I
+BUS1503 - Accounting for Managers
+BUS1303 - Marketing
+BUS3203 - Strat Mgt Busi Simulation",Marketing Management and Accounting,years of teaching experience: 24 years of professional/management experience: 5 Professional Certification: ISW/FTW/TTW,Certification,True,False,False,False,27.05,False,2,True,False,Accounting & Finance,False,BUS1303; BUS1503; BUS3203; BUS4113,4,24.0,5.0,True
+93,LT9000339,Byfield Cheri,Bristol,FA,Faculty,1993-08-14,,Kim Hughes,Masters,Master of Business Administration,Marketing,University of Leicester,"Master of Business Administration (Marketing), Bachelor of Business Admin. (Business Administration)","LSS2533 - Research Methods
+BUS1303 - Marketing
+BUS3203 - Strat Mgt Busi Simulation
+BUS4643 - Cross Cultural Management",Marketing Management,"years of teaching experience: 21 years of professional/management experience: 2 Professional Certification: ISW, FTW and TTW",Certification,True,False,False,False,23.05,False,2,True,False,Marketing,False,BUS1303; BUS3203; BUS4643; LSS2533,4,21.0,2.0,True
+94,LT9252163,Courtney Wood,Bristol,FA,Faculty,2012-08-26,,Kim Hughes,Masters,Master of Business Administration,International Banking &Finance,University of Birmingham,"Master of Business Administration (International Banking &Finance), Bachelor of Business Admin. (Business), Master of Business Administration (Finance)","BUS4183 - Corporate Finance
+BUS4213 - Financial Quantitative Methods
+BUS2303 - Financial Management
+BUS4263 - Corp Finance and Banking
+BUS3203 - Strat Mgt Busi Simulation",Finance and International Banking and Finance,years of teaching experience: 14 years of professional/management experience: 1,Industry & Teaching experience,True,False,False,False,4.01,False,3,True,False,Accounting & Finance,False,BUS2303; BUS3203; BUS4183; BUS4213; BUS4263,5,14.0,1.0,False
+95,LT9214892,Ryan Green,Bristol,FA,Faculty,2010-10-03,,Kim Hughes,Doctorate,Doctorate in Philosophy,Economics,McGill University,"Doctorate in Philosophy (Economics), Masters (Economic Policy Management)","BUS2203 - Business Stats for Managers
+BUS4283 - Islamic Finance and Banking
+BUS1103 - Economics for Managers
+BUS4243 - International Trade & Finance
+BUS4273 - Wealth and Risk Management
+BUS4663 - International Trade",Economics/Finance,years of teaching experience: 13 years of professional/management experience: 5,Industry & Teaching experience,True,False,False,False,5.91,False,2,False,False,Accounting & Finance,False,BUS1103; BUS2203; BUS4243; BUS4273; BUS4283; BUS4663,6,13.0,5.0,False
+96,LT9255429,Peter Fowler,Bristol,FA,Faculty,2014-02-02,,Kim Hughes,Masters,Masters,Accounting & Finance,St. Joseph's University,"Masters (Accounting & Finance), Bachelor (Business Administration), Certificate (Educational Studies)","BUS3406 - Work Related Learning
+BUS4223 - Retail Finance and Banking
+BUS4233 - Financial Assets and Markets
+LSS2103 - Personal Finance
+BUS1503 - Accounting for Managers",Finance and Accounting,"Six Sigma,
+years of teaching experience: 12 years of professional/management experience: 9",Industry & Teaching experience,True,False,False,False,2.58,False,3,True,False,Accounting & Finance,False,BUS1503; BUS3406; BUS4223; BUS4233; LSS2103,5,12.0,9.0,False
+97,LT9157398,Disha Tiwari,Bristol,FA,Faculty,2009-08-09,,Kim Hughes,Masters,Master of Commerce,Accounting,University of Dhaka,"Bachelor of Commerce (Accounting), Master of Business Administration (Business Administration), Master of Commerce (Accounting)","BUS2203 - Business Stats for Managers
+LSM1003 - Applied Mathematics
+BUS2303 - Financial Management
+LSS2103 - Personal Finance
+BUS4133 - Managerial Accounting I",Accounting,years of teaching experience: 12years of professional/management experience: 15,Industry & Teaching experience,True,False,False,False,7.06,False,3,True,False,Accounting & Finance,False,BUS2203; BUS2303; BUS4133; LSM1003; LSS2103,5,12.0,15.0,False
+98,LT9021162,Tim Amusan,Bristol,FA,Faculty,2015-02-22,,Kim Hughes,Masters,Master of Science,Management,Milano Graduate School of Mang,"Post Graduate Diploma (Info. System & Management), Bachelor of Arts (Asian Studies), Master of Science (Management)","BUS4956 - Integrative Industry Project
+BUS4926 - Integrative Industry Project
+BUS3203 - Strat Mgt Busi Simulation",Management,,Industry & Teaching experience,True,False,False,False,1.52,False,3,False,True,Management,False,BUS3203; BUS4926; BUS4956,3,,,False
+99,LT9328961,Ashley Lesile,Bristol,FA,Faculty,2015-08-09,,Kim Hughes,Doctorate,PhD,Internal Auditing,CapePeninsula UnivofTechnology,"Diploma (Business Information Tech), Higher Diploma (Education), PhD (Internal Auditing), Bachelor (Accounting & Finance), Masters (Taxation), Post Graduate Diploma (Accounting & Finance)","BUS3406 - Work Related Learning
+BUS4123 - Auditing
+BUS4163 - Taxation
+BUS1503 - Accounting for Managers",Internal Auditing,,Industry & Teaching experience,True,False,False,False,1.06,False,6,False,True,Accounting & Finance,False,BUS1503; BUS3406; BUS4123; BUS4163,4,,,False
+100,LT9308826,Jackie Turner,Bristol,FA,Adjunct Faculty,2015-09-06,2015-12-22,Nick Omotayo,,,,,"Bachelor (Hospitality Management), Masters (Business)",,,,Industry & Teaching experience,True,False,False,True,0.29,False,2,False,False,,False,,0,,,False
+101,LT9210710,Kala Jegathjenan,Bristol,FA,Faculty,2010-08-31,,,Masters,MA in Accounting,Accounting,Bowling Green State University,"Bachelor in Business Administration (General Business), MA in Accounting (Accounting)",,Accounting,,Industry & Teaching experience,True,False,False,False,6.0,False,2,True,True,Accounting & Finance,False,,0,,,False
+102,LT9303893,James Orr,Bristol,FA,Adjunct Faculty,2015-08-23,2015-12-22,,,,,,"Masters (Finance), Bachelor (Economics)",,,,Industry & Teaching experience,True,False,False,True,0.33,False,2,False,False,,False,,0,,,False
+103,,Sebastian Alexander,Bristol,FA,Faculty,2016-08-14,,Nick Omotayo,Doctorate,PhD in Economics,Islamic Finance,"University of Mediterranean, France & University Tunis El Manar, Tunisa","Bachelor(Banking and Monetary Economics), Masters( Banking and Monetary Economics)","Financial Derivatives, Investment, Isalmic financial system,",Islamic Finance and Finance,"2 years professional experience + 13 teaching experience and active researcher. Curriculum development experience. Certifications- Certified Islamic Finance Expert, Certificate Takaful Professional, Certificate Isalmic Finance Executive",Certification/Researcher/Curriculum Development,False,False,False,False,0.05,True,2,False,False,Accounting & Finance,True,,0,,2.0,True
+104,,Kate Mclocklan,Bristol,FA,Faculty,2016-08-14,,Nick Omotayo,Doctorate,PhD in Accounting,Accounting & Finance,Amman Arab University,"Bachelor(Accounting), Masters(Accounting & Finance)","Auditing, Islamic Accounting, Financial Accounting, Cost & managerial Accounting",Accounting & Finance,20 professional experience + 5 teaching. Trainer for CMA Exams and Accreditation experience.,Industry & Teaching experience,False,False,False,False,0.05,True,2,False,False,Accounting & Finance,True,,0,,,True
+105,,Nicolas Caisip,Bristol,FA,Faculty,,,Nick Omotayo,Doctorate,PhD in Management Sciences,HRM,University of Tunis,"Bachelor(Finance), Masters( MBA)","Introduction to HRM, Performance Mgt, HR Strategic Mgt",HRM,3 years professional experience + 20 years teaching,Industry & Teaching experience,False,False,False,False,,False,2,True,False,Human Resources,True,,0,20.0,3.0,False
+106,,Paul Statham,Bristol,FA,Faculty,2016-08-14,,Nick Omotayo,Doctorate,PhD,HRM and Organizational Behaviour,University of Manchester,"Bachelor(Organizational Behaviour), Masters(Employment and Labour Studies)","HRM, Organizational Behaviour, Strategic Mgt, Entrepreneurship",HRM,6 years professional experience + 24 years teaching and active researcher,Researcher,False,False,False,False,0.05,True,2,False,False,Human Resources,True,,0,24.0,6.0,False
+107,,Muhammad Kamran,Bristol,FA,Faculty,2016-08-14,,Nick Omotayo,Doctorate,PhD in Management,Finance/ Economics,Rutgers University,"Bachelor( Business Administration), Masters( Finance/Economic)","Advanced Financial Mgt, Quantitative Business Methods, International Business",Finance/Economics,"12 years professional experience( mainly consulting) + 30 years teaching mainly MBA. Certifications- Certified Supply Chain Manager, Certified Supply Chain Analyst, PMP, Lean Six Sigma Black Belt and many certifications in Aviation Law and Aviation Finance and Accounting",Certification,False,False,False,False,0.05,True,2,True,False,Accounting & Finance,True,,0,30.0,12.0,True
+108,,Bridlington Yb,Bristol,FA,Faculty,2016-08-14,,Nick Omotayo,Doctorate,PhD,Human Resource Development,Pennsylvania State University,"Bachelor( Social Studies), Masters( Social Studies/History)","HRM,Training and Development, Operations Mgt, Sucession Planning",HRM and Labour Economics,"17 years Reserach and teaching experience. AACSB accreditaion and curriculum assessment, curricula design, accreditation experience (AACSB and EQUIS), grant writing, and reporting. Certifications: HRD Certificate, Oil and Gas Accounting Certificate",Certification/Curriculum Development,False,False,False,False,0.05,True,2,False,False,Economics,True,,0,17.0,,True
+109,LT9328836,Julie Ayliffe,Brighton,FA,Faculty,2015-08-09,,Kim Hughes,Masters,MBA,,University of Western Sydney,,,,,Industry & Teaching experience,True,False,False,False,1.06,False,0,True,False,,False,,0,,,False
+110,LT9000603,Deann Giscombe,Brighton,FA,Faculty,1995-08-14,,Kim Hughes,Masters,Master of Arts,Teaching,University of Memphis,"Bachelor of Science (Business Adm (Accounting)), Master of Arts (Teaching)","BUS1203 - Software Apps for Business
+LSS2003 - Creating Your Future",Business Computing,"years of teaching experience: 20 years of professional/management experience
+Professional Certification: ICDL",Certification,True,False,False,False,21.05,False,2,False,False,Information Systems,False,BUS1203; LSS2003,2,20.0,20.0,True
+111,LT9252317,Lucy Ska Deadman,Cardiff,FA,Faculty,2012-08-26,,Harriet Mensah,Doctorate,PhD,Banking,University of Wales,"Certificate (English Language), Master of Arts (Banking & Finance), PhD (Banking), Bachelor (Economics)","BUS4183 - Corporate Finance
+BUS4213 - Financial Quantitative Methods
+BUS4243 - International Trade & Finance
+BUS4273 - Wealth and Risk Management
+BUS4263 - Corp Finance and Banking",Finance,"years of teaching experience - 11
+Industry experience 4 years.",Industry & Teaching experience,True,False,False,False,4.01,False,4,False,False,Accounting & Finance,False,BUS4183; BUS4213; BUS4243; BUS4263; BUS4273,5,11.0,4.0,False
+112,LT9255235,Michael Stickland,Cardiff,FA,Faculty,2012-10-01,,Harriet Mensah,Doctorate,PhD,Management,Int'l Academy ofMgt &Economics,"Master of Education (Training Development), PhD (Management)","BUS4583 - ISO Standards and Excellence
+BUS4543 - Quality Management Tools
+BUS2103 - Operations Management",Human Resources,"Work experience-19 years,
+Teaching -8 years.
+Certifications-Associate of ICSA (Singapore-UK), Associate ICMA (Australia), Certified ISO 9000 Lead Assessor.",Certification,True,False,False,False,3.92,False,2,False,False,Human Resources,False,BUS2103; BUS4543; BUS4583,3,,19.0,True
+113,LT9258347,Delicia Hayes,Cardiff,FA,Faculty,2013-08-14,,Harriet Mensah,Masters,Master of Arts,Economics,University of Illinois,"Bachelor (Economics), Master of Arts (Economics)","BUS1103 - Economics for Managers
+LSS2103 - Personal Finance",Economics,"Years of teaching Exp: 12
+Years of Industry Exp -5",Industry & Teaching experience,True,False,False,False,3.05,False,2,False,False,Economics,False,BUS1103; LSS2103,2,,12.0,False
+114,LT9280970,Asim Rafiq,Cardiff,FA,Faculty,2015-08-09,,Harriet Mensah,Masters,Master of Business Administration,Business Administration,Murdoch University,"Certificate (Executive Education), Bachelor (Electronics Communication), Master of Business Administration (Business Administration)","BUS3406 - Work Related Learning
+BSD2213 - Retail Customer Service
+BUS1003 - Management and Leadership
+BUS1303 - Marketing",Business Administration,,Industry & Teaching experience,True,False,False,False,1.06,False,3,True,True,General Business,False,BSD2213; BUS1003; BUS1303; BUS3406,4,,,False
+115,LT9254562,Jason Cahill,Cardiff,FA,Faculty,2012-09-16,,Harriet Mensah,Masters,Master of Education,Instructional Technology,Utah State Unviersity,"Master of Education (Instructional Technology), Master of Science (Management), Bachelor of Science (Secondary Education)",BUS2403 - Innovation & Entrepreneurship,Business Management,"Years of Teaching Experience: 17 Years of Prof./ Mgmt Experience: 14 Prof. Certifications: NxLevel Business Training Certificication, TQM Management Certification, Professional Online Instructor Certification",Certification,True,False,False,False,3.96,False,3,False,False,Management,False,BUS2403,1,17.0,,True
+116,LT9001182,Roney Alan,Cardiff,FA,Faculty,2003-01-17,,Harriet Mensah,Masters,Master of Science,Forensic Accounting,University of Portsmouth,"Higher Diploma (Education), Bachelor of Commerce (Commerce), Master of Science (Forensic Accounting)","BUS4113 - Financial Accounting I
+BUS1503- Accounting for Managers",Accounting,"Years of Teaching Experience – 28 years
+Industry Experience – 5 years
+Management/Supervisory Experience – 3 years
+Prof. Certifications – CELTA
+Associate of ACFE (US)",Certification,True,False,False,False,13.62,False,3,False,False,Accounting & Finance,False,BUS1503; BUS4113,2,,,True
+117,LT9004728,Junior Khoza,Cardiff,FA,Faculty,2002-07-27,,Harriet Mensah,Masters,Master of Business Administration,Total Quality Management,University of Leicester,"Certificate (Int'l Computer Driving License), Diploma (Business Computing), Higher Diploma (Graphic Arts), Certificate (CELTA), Master of Business Administration (Total Quality Management), Diploma (Management)","LSH2903 - Community Service Learning
+LSH2203 - Critical Thinking",Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,14.1,False,6,True,False,Management,False,LSH2203; LSH2903,2,,5.0,False
+118,LT9058669,Emma Hazlewood,Cardiff,FA,Faculty,2006-08-12,,Harriet Mensah,Masters,Master of Science,Business Computing Science,Texas A&M University,"Bachelor of Science (Economics), Master of Science (Business Computing Science), Master of Science (Economics)","BUS4143 - IFRS
+BUS4173 - Managerial Accounting II
+BUS4916 - Integrative Industry Project
+BUS4163 - Taxation
+BUS4133 - Managerial Accounting I",Economics and General Business,"20 years industry experience
+20 years teaching experience",Industry & Teaching experience,True,False,False,False,10.05,False,3,False,False,Economics,False,BUS4133; BUS4143; BUS4163; BUS4173; BUS4916,5,20.0,20.0,False
+119,LT9303985,Harvi Bharani,Cardiff,FA,Faculty,2014-09-22,,Harriet Mensah,Doctorate,PhD,Business Management,University of Edinburgh,"Master of Science (International Business), Bachelor (History), PhD (Business Management)","BUS4533 - Int'l Quality Mgt System
+BUS4563 - Strategic Marketing Management
+BUS4573 - Advanced Strategic Management
+BUS4936 - Integrative Industry Project",International business;Entreprenureship and Innovation; Strategy,"Years of Teaching Experience - 4
+Years of Professional/Management Expirience - 10
+Professional Certifications-Certificate of Entrepenuership from Cambridge University,",Certification,True,False,False,False,1.94,False,3,False,False,Management,False,BUS4533; BUS4563; BUS4573; BUS4936,4,4.0,4.0,True
+120,LT9018232,Edi Cinkilic,Cardiff,FA,Faculty,2012-10-10,,Harriet Mensah,Masters,Master of,Criminology & Criminal Justice,Griffith University,"Master of (Criminology & Criminal Justice), Bachelor (Business Management), Higher Diploma (eBusiness Management)","BUS-1403_(Business Ethics and Corporate)
+BUS-3406_(Work Related Learning)
+BSD-1233_(Ethics in a Retail Environment)
+BUS-1403_(Business Ethics and Corporate)",Human Resource & Marketing Management,"Years of Teaching Experience - 13
+Years of Professional/Management Expirience - 12
+Professional Certifications: Oracle Certification",Certification,True,False,False,False,3.89,False,3,False,False,Human Resources,False,BSD1233; BUS1403; BUS3406,3,13.0,13.0,True
+121,LT9258471,Nicola Cuthbertson,Cardiff,FA,Faculty,2013-08-14,,Harriet Mensah,Masters,Master of Business Administration,Business Administration,Karnataka State Open University,Master of Business Administration (Business Administration),"BUS1003 - Management and Leadership
+BUS1303 - Marketing
+BUS4323 - Career Development Planning","Marketing Management, Human Resource Management, Strategy","Years of Teaching Experience - 14 years
+Years of Professional/Management Experience - 5 years
+Professional Certifications: Oracle Certification",Certification,True,False,False,False,3.05,False,1,True,False,Human Resources,False,BUS1003; BUS1303; BUS4323,3,14.0,5.0,True
+122,LT9251537,Christopher Downie,Cardiff,FA,Faculty,2012-08-26,,Harriet Mensah,Masters,Master of Business Administration,Management,University of Calif.- Los Angeles,"Bachelor of Science (Business Administration), Juris Doctor (Law), Master of Business Administration (Management)","BUS2003 - Business and Commercial Law
+BUS4313 - Empl Relations UAE Labour Law
+LSH2343 - Ethical Issues
+BUS4253 - Law, Ethics and Prof Standards",Commercial Law,16 years Professional+ 5 years Teaching,Industry & Teaching experience,True,False,False,False,4.01,False,3,True,False,Law,False,BUS2003; BUS4253; BUS4313; LSH2343,4,5.0,16.0,False
+123,LT9003374,Jonathan Conway,Cardiff,FA,Faculty,1992-01-11,,Harriet Mensah,Masters,MA International Business,International Business,University of Wollongong,"MA International Business (International Business), Bachelor of Arts (Mass Communication)",BUS1303 - Marketing,Marketing Management,"Years of Teaching Experience - 6 yrs
+Years of Professional/Management Expirience - 19 yrs
+Professional Certifications: PGCTHE & CELTA",Certification,True,False,False,False,24.64,False,2,False,False,Marketing,False,BUS1303,1,6.0,,True
+124,LT9305880,Allan Knox,Cardiff,FA,Faculty,2015-01-19,,Harriet Mensah,Doctorate,PhD,Management,University of Canterbury,"PhD (Management), Bachelor (Economics), Post Degree Certificate (Teaching), Masters (Information Management)",BUS1203 - Software Apps for Business,General Management/Entrepreneurship,Years of teaching experience: 9 years. Years of management experience 6+ years. Graduate Certificate in tertiary teaching,Industry & Teaching experience,True,False,False,False,1.62,False,4,False,False,Management,False,BUS1203,1,9.0,6.0,True
+125,LT9001037,Peter Jobling,Cardiff,FA,Faculty,1996-08-11,,Harriet Mensah,Masters,Master of Science,TESOL,University of Pennsylvania,"Master of Business Administration (Management), Bachelor (Political Science), Master of Science (TESOL)",BUS2203 - Business Stats for Managers,"Management, Business Statistics","Years of Teaching Experience - 20 yrs
+Years of Professional/Management Expirience - 3 yrs",Industry & Teaching experience,True,False,False,False,20.05,False,3,True,False,Management,False,BUS2203,1,20.0,,False
+126,LT9301252,Lloyd Johnson,Cardiff,FA,Faculty,2014-08-17,,Harriet Mensah,Masters,Masters,,American University of Beirut,"Masters (), Bachelor (Business Administration)","BUS4153 - Financial Accounting II
+BUS4926 - Integrative Industry Project
+BUS4123 - Auditing
+BUS4223 - Retail Finance and Banking
+BUS4233 - Financial Assets and Markets",Fnance and accounting,years teaching experience: 10+ management experiece-5 years,Industry & Teaching experience,True,False,False,False,2.04,False,2,True,False,Accounting & Finance,False,BUS4123; BUS4153; BUS4223; BUS4233; BUS4926,5,10.0,,False
+127,LT9303074,Danny Power,Cardiff,FA,Faculty,2014-08-26,,Harriet Mensah,Masters,Master of Science,Operational Research,University of Strathclyde,"Master of Science (Operational Research), Bachelor of Science (Electrical Engineering)","BUS3103 - Internat Busi Globalisation
+BUS4956 - Integrative Industry Project",Operations Management/Management Scineces/OR,Years of teaching experience: 3+ years. Years of management experience: 4 years,Industry & Teaching experience,True,False,False,False,2.02,False,2,False,False,Management,False,BUS3103; BUS4956,2,3.0,4.0,False
+128,LT9211326,Jordanne Young,Cardiff,FA,Faculty,2011-01-30,,Harriet Mensah,Doctorate,PhD,Integrtd Textile & Apparel Sci,Auburn University,"PhD (Integrtd Textile & Apparel Sci), Bachelor (Accounting & Finance), Master of Science (Integrtd Textile & Apparel Sci)","BUS4553 - Strategic Supply Chain Managem
+BUS3406 - Work Related Learning
+BSD1253 - Arabic Retail Environment
+BUS4513 - Strat Decisions with Mgt Sc
+BSD2033 - Basic Accounting",Integrtd Textile & Apparel Sci,,Industry & Teaching experience,True,False,False,False,5.59,False,3,False,True,Other,False,BSD1253; BSD2033; BUS3406; BUS4513; BUS4553,5,,,False
+129,LT9010830,Jayke Rouse,Cardiff,FA,Faculty,2004-08-13,,Harriet Mensah,Masters,Master of Business Administration,International Business,University College Dublin,"Master of Business Administration (International Business), Diploma (General Management), Graduateship (Marketing)","BUS1403 - Business Ethics and Corporate
+BUS3203 - Strat Mgt Busi Simulation",Business Administration,"Years of teaching experience: 18 years. Years of management experience 10. Teaching Certification :CIM, CELTA, Cert in Business Ethics teaching. DBA (ABD).",Certification,True,False,False,False,12.05,False,3,True,False,General Business,False,BUS1403; BUS3203,2,18.0,10.0,True
+130,LT9001588,Samantha Haynes,Cardiff,FA,Faculty,2010-01-24,,Harriet Mensah,Masters,Master of Business Administration,Human Resource Management,University of New England,"Graduate Diploma (Educational Studies), Graduate Certificate (Learning Technologies), Master of Business Administration (Human Resource Management), Diploma (Teaching), Master of Education (TESOL)","BUS4383 - Performance Management
+BUS4353 - Int Human Resource Management
+BUS4373 - Strategic HRM
+BSD2013 - Introduction to Human Resource",Human Resources,12 years Professional+ 8 years teaching,Industry & Teaching experience,True,False,False,False,6.6,False,5,True,False,Human Resources,False,BSD2013; BUS4353; BUS4373; BUS4383,4,8.0,12.0,False
+131,LT9001193,Mary Aldoseri,Cardiff,FA,Faculty,1997-08-16,,Harriet Mensah,Masters,Master of Commerce,Commerce,University of Wollongong,"Bachelor of Commerce (Commerce), Master of Commerce (Commerce)","BUS2303 - Financial Management
+BUS4283 - Islamic Finance and Banking",Finance,"18 years teaching experience. 3 years Industry experience. Professional Online Instructor Certification. Nikai Chancellors Award for Innovation in Teaching in the Higher Colleges of Technology, August, 2007, ISW Certified Webmaster.",Certification,True,False,False,False,19.04,False,2,False,False,Accounting & Finance,False,BUS2303; BUS4283,2,18.0,3.0,True
+132,LT9234672,Zikida Koudou,Cardiff,FA,Faculty,2012-08-26,,Harriet Mensah,Masters,Masters,Hospitality Management,University of Houston,"Bachelor (Hotel Restaurant Tourism Admin), Masters (Hospitality Management)","BUS1403 - Business Ethics and Corporate
+BUS1203 - Software Apps for Business
+BUS2913 - Sustaining Cultural Identity",Economics/Management/Marketing/Tourism/Hospitality,"Yrs of Teaching Experience - 15 years Professional/Management Experience - 23 years Professional Certification -Certified Hotel Administration
+American Hotel Motel Association Educational Institute, October 1989
+Holiday Inn University, Holiday Inns, Inc.,
+General Management Seminar, May 1982
+Food and Beverage Management Seminar, September 1978",Certification,True,True,False,False,4.01,False,2,False,False,Economics,False,BUS1203; BUS1403; BUS2913,3,15.0,23.0,True
+133,,Todd Cassius Stone,Cardiff,FA,Faculty,2016-08-14,,Harriet Mensah,Doctorate,PhD in Accounting,Accounting,Capella University,"Bachelor( Accounting), Masters(Taxation)","Financial & Managerial Accounting, Taxation, Non-Profit and Municipal Accounting",Accounting,"12 years professional experience + 11 years teaching. Certifications: Institute of Cerfied Public Accountants- Central Florida Chapter, Member of Institute of Internal Auditor",Certification,False,False,False,False,0.05,True,2,False,False,Accounting & Finance,True,,0,11.0,12.0,False
+134,,Shazia Chowdry,Cardiff,FA,Faculty,2016-08-14,,Tony Emmanuel,Doctorate,PhD,HRD,University of Nebraska,"Bachelor( Business Administration), Masters( MBA)","Business Law, Leadership, Risk Mgt, Operations Mgt",HRM and Management,25 years professional experience + 20 years tecahing and active researcher.,Researcher,False,False,False,False,0.05,True,2,True,False,Human Resources,True,,0,20.0,25.0,False
+135,LT9328927,Tina Adams,Belfast,FA,Trainee,2015-08-09,,Orlamei Princess,Masters,Master of International Business,,Hult International Business School,,"BUS2403 - Innovation & Entrepreneurship
+BUS1403 - Business Ethics and Corporate",,,Industry & Teaching experience,True,False,False,False,1.06,False,0,False,False,,False,BUS1403; BUS2403,2,,,False
+136,LT9276868,James Hart,Belfast,FA,Faculty,2013-08-14,,Orlamei Princess,Doctorate,PhD,Interdisciplinary Studies,University of Madras,"Master of Business Administration (Systems and Int'l Business), Masters (Economics), PhD (Interdisciplinary Studies), Bachelor (Electronics & Instrumentation)","BUS2203 - Business Stats for Managers
+BUS2103 - Operations Management",Business Administration,"1. Chartered Manager
+2. Associate - College of Teachers
+7 years professional+ 7 years teaching experience",Industry & Teaching experience,True,False,False,False,3.05,False,4,True,False,General Business,False,BUS2103; BUS2203,2,7.0,7.0,True
+137,LT9276865,Dennis Harnett,Belfast,FA,Faculty,2013-08-14,,Orlamei Princess,Doctorate,PhD,Human Resource Management,JRN Rajasthan Vidyapeeth University,"Certificate (Human Resource Management), Bachelor (Business Management), PhD (Human Resource Management), Certificate (Law), Master of Business Administration (Human Resource Management)","BUS3003 - Managing People &Organisations
+BUS2003 - Business and Commercial Law
+BUS4373 - Strategic HRM",Human Resources,"5 years professional experience +6 years teaching , SPHR",Industry & Teaching experience,True,False,False,False,3.05,False,5,True,False,Human Resources,False,BUS2003; BUS3003; BUS4373,3,6.0,5.0,False
+138,LT9020705,Thomas Best,Belfast,FA,Faculty,2005-08-06,,Orlamei Princess,Masters,Master of Philosophy,Tourism Tourist & Hotel Mgt.,University of Queensland,"Bachelor of Business Admin. (Hospitality-Tourism Management), Master of Philosophy (Tourism Tourist & Hotel Mgt.)",BUS2913 - Sustaining Cultural Identity,Tourism management,"4 years professional+ 21 years Teaching ,
+Certificate 1V Workplace Training and Assessment",Industry & Teaching experience,True,False,False,False,11.07,False,2,False,False,Hospitality & Tourism,False,BUS2913,1,21.0,4.0,True
+139,LT9283130,Richard Freeman,Belfast,FA,Faculty,2014-03-02,,Orlamei Princess,Doctorate,PhD,Education,University of Central Florida,"Masters (International Management), PhD (Education), Associate Degree (Business Administration), Masters (Software Development), Bachelor of Science (Computer & Information Science)","BSD2263 - Socially Responsible Retailing
+BUS2403 - Innovation & Entrepreneurship
+BSD2023 - Software Applications II
+BUS4563 - Strategic Marketing Management
+BUS1203 - Software Apps for Business",Tourism management,20 years teaching & 9 years teaching experience,Industry & Teaching experience,True,False,False,False,2.5,False,5,True,False,Hospitality & Tourism,False,BSD2023; BSD2263; BUS1203; BUS2403; BUS4563,5,20.0,,False
+140,LT9328959,Nikki Lawrence,Belfast,FA,Faculty,2015-08-09,,Orlamei Princess,Doctorate,PhD,General Business,Capella University,PhD (General Business),"BUS4843 - Supply Chain Strategy & Mgt
+BUS4966 - Integrative Industry Project
+BUS4643 - Cross Cultural Management",General Business,,Industry & Teaching experience,True,False,False,False,1.06,False,1,False,True,General Business,False,BUS4643; BUS4843; BUS4966,3,,,False
+141,LT9258935,Adam Leech,Belfast,FA,Faculty,2013-03-05,,Orlamei Princess,Doctorate,PhD,Business Management,Unv Negros Occidental-Recoleto,"Master of Business Administration (Business Administration), BSc in Commerce (Banking & Finance), PhD (Business Management)","BUS4956 - Integrative Industry Project
+BUS4813 - Supply Chain Concept/Practices
+BUS4543 - Quality Management Tools",Business Management,,Industry & Teaching experience,True,False,False,False,3.49,False,3,True,True,Management,False,BUS4543; BUS4813; BUS4956,3,,,False
+142,LT9237412,Catherine Mitchell,Belfast,FA,Faculty,2012-08-26,,Orlamei Princess,Doctorate,PhD,Management,JJ Tibrewala University,"Master of Business Administration (Business), PhD (Management)","BUS4123 - Auditing
+LSS2103 - Personal Finance
+BSD2033 - Basic Accounting",Accounting,5 years professional + 8 years teaching,Industry & Teaching experience,True,False,False,False,4.01,False,2,True,False,Accounting & Finance,False,BSD2033; BUS4123; LSS2103,3,8.0,5.0,False
+143,LT9301068,Carol Maxwell,Belfast,FA,Trainee,2014-08-24,,Orlamei Princess,Bachelor,Bachelor of Science,Finance,Zayed University,Bachelor of Science (Finance),"BSD2222 - Retailing Project I
+BSD2067 - Business Work Placement",Finance,,Industry & Teaching experience,True,False,False,False,2.02,False,1,False,True,Accounting & Finance,False,BSD2067; BSD2222,2,,,False
+144,LT9283122,Kirsty Miller,Belfast,FA,Faculty,2014-02-11,,Orlamei Princess,Doctorate,PhD,Economics,University of Manchester,"Master of Arts (Economics), PhD (Economics), Masters (International Economics)","BUS2203 - Business Stats for Managers
+BUS1103 - Economics for Managers
+BUS1203 - Software Apps for Business
+BUS4663 - International Trade",Economics,,Industry & Teaching experience,True,False,False,False,2.55,False,3,False,True,Economics,False,BUS1103; BUS1203; BUS2203; BUS4663,4,,,False
+145,LT9328996,Zikida Koudou,Belfast,FA,Faculty,2015-08-09,,Orlamei Princess,Doctorate,PhD,Economics Science,University of Montenegro,"PhD (Economics Science), Bachelor (Ecological Science), Masters (International Business)","BUS3103 - Internat Busi Globalisation
+BSD2252 - Retailing Project II
+BSD2067 - Business Work Placement
+BUS2913 - Sustaining Cultural Identity",Economics Science,,Industry & Teaching experience,True,True,False,False,1.06,False,3,False,True,Economics,False,BSD2067; BSD2252; BUS2913; BUS3103,4,,,False
+146,LT9284496,Gurjeet Kaur Judge,Belfast,FA,Trainee,2014-04-13,,Orlamei Princess,Bachelor,Bachelor of Business Admin.,Management,Kent University,Bachelor of Business Admin. (Management),"BUS1403 - Business Ethics and Corporate
+BSD2067 - Business Work Placement
+BUS1003 - Management and Leadership",Management,,Industry & Teaching experience,True,False,False,False,2.38,False,1,False,True,Management,False,BSD2067; BUS1003; BUS1403,3,,,False
+147,LT9001939,Trevor Halliday,Belfast,FA,Faculty,2000-01-22,,Orlamei Princess,Masters,Masters,Applied Linguistics,University of Southern Queensland,"Diploma (Early Childhood Education), Graduate Diploma (Second Language Teaching), Masters (Applied Linguistics), Master of Science (Training & Performance Mgt.), Bachelor of Education (Asian Studies)","BUS4323 - Career Development Planning
+BUS2913 - Sustaining Cultural Identity
+BUS4343 - Training and Development",HRM,19 years Teaching,Industry & Teaching experience,True,False,False,False,16.61,False,5,False,False,Human Resources,False,BUS2913; BUS4323; BUS4343,3,19.0,,False
+148,LT9001102,Joshua Campbell,Belfast,FA,Faculty,1997-01-11,,Orlamei Princess,Masters,Master of Law,Law,University of Northumbria,"Master of Law (Law), AD in Banking (Banking)","BUS2003 - Business and Commercial Law
+BUS4313 - Empl Relations UAE Labour Law
+BUS1503 - Accounting for Managers",Law,17 years Professional+29 Years Teaching,Industry & Teaching experience,True,False,False,False,19.64,False,2,False,False,Law,False,BUS1503; BUS2003; BUS4313,3,29.0,17.0,False
+149,LT9216528,Stephanie Gillan,Belfast,FA,Faculty,2011-02-10,,Orlamei Princess,Masters,Master of Strategic HR mgmt.,Human Resource Management,University of Wollongong,Master of Strategic HR mgmt. (Human Resource Management),"BUS3406 - Work Related Learning
+BUS1003 - Management and Leadership",HRM,2 years experience,Industry & Teaching experience,True,False,False,False,5.56,False,1,False,False,Human Resources,False,BUS1003; BUS3406,2,,,False
+150,LT9062197,Natasha Duffy,Belfast,FA,Faculty,2010-01-24,,Orlamei Princess,Masters,Master of Business Administration,Business Administration,University of Dhaka,"Master of Business Administration (Business Administration), Bachelor (Finance)","BUS3103 - Internat Busi Globalisation
+BSD1223 - Marketing Principles
+BUS1303 - Marketing",Marketing,19 years professional+ 6 years Teaching,Industry & Teaching experience,True,False,False,False,6.6,False,2,True,False,Marketing,False,BSD1223; BUS1303; BUS3103,3,6.0,19.0,False
+151,LT9135620,Thomas Czekirda,Belfast,FA,Faculty,2008-09-21,,Orlamei Princess,Doctorate,Doctorate in Philosophy,Management,Devi Ahliya Vishwavidyalaya,"Bachelor of Commerce (Commerce), Doctorate in Philosophy (Management), Master of Business Administration (Finance)","BUS4623 - International Business Finance
+BUS4213 - Financial Quantitative Methods
+BUS4243 - International Trade & Finance
+BUS4273 - Wealth and Risk Management",Finance,3 years professional+ 18 years Teaching,Industry & Teaching experience,True,False,False,False,7.94,False,3,True,False,Accounting & Finance,False,BUS4213; BUS4243; BUS4273; BUS4623,4,18.0,3.0,False
+152,LT9276619,Timsam Hodgins,Belfast,FA,Faculty,2013-08-14,,Orlamei Princess,Doctorate,PhD in Education,Organization And Leadership,University of San Francisco,"PhD in Education (Organization And Leadership), Master of Business Administration (Business Administration), Bachelor (Commerce)","BUS2403 - Innovation & Entrepreneurship
+BUS3903 - Contemporary Business
+BSD2013 - Introduction to Human Resource",Management,12 years professional+ 3.5 years teaching,Industry & Teaching experience,True,False,False,False,3.05,False,3,True,False,Management,False,BSD2013; BUS2403; BUS3903,3,3.5,12.0,False
+153,LT9135140,Jennifer Mccabe,Belfast,FA,Faculty,2009-08-16,,Orlamei Princess,Masters,Master of Business Administration,Business Administration,University of Madras,"Master of Business Administration (Business Administration), Bachelor of Business Admin. (Business Administration)",BUS2103 - Operations Management,Marketing,7 years Professional+ 8 years teaching,Industry & Teaching experience,True,False,False,False,7.04,False,2,True,False,Marketing,False,BUS2103,1,8.0,7.0,False
+154,LT9012697,Dean Adams,Belfast,FA,Faculty,2005-01-29,,Orlamei Princess,Masters,Master of Science,International Administration,School for Intl. Training,"Master of Science (International Administration), Bachelor of Science (Finance)","BUS3406 - Work Related Learning
+BUS3903 - Contemporary Business
+BUS1203 - Software Apps for Business",Management,16 years Professional+ 8 years Teaching,Industry & Teaching experience,True,False,False,False,11.59,False,2,False,False,Management,False,BUS1203; BUS3406; BUS3903,3,8.0,16.0,False
+155,LT9329005,Rudo Mutonono,Belfast,FA,Faculty,2015-08-09,,Orlamei Princess,Doctorate,Doctorate,,Technical University of Varna,,"BUS3903 - Contemporary Business
+BUS1203 - Software Apps for Business
+BSD2067 - Business Work Placement
+BUS1303 - Marketing",,,Industry & Teaching experience,True,False,False,False,1.06,False,0,False,False,,False,BSD2067; BUS1203; BUS1303; BUS3903,4,,,False
+156,LT9251080,Zhorna Ali,Belfast,FA,Faculty,2012-08-26,,Rob Jenkins,Masters,Master of Professional Studies,Information Technology,Auckland University of Technol,"Higher Diploma (Computer Studies), Certificate (Adult Education), Post Graduate Diploma (Economics), Master of Professional Studies (Information Technology), Certificate (Adult & Vocational Education), Post Graduate Certificate (Business), Bachelor (Arts), Bachelor (Business IT), Diploma (Computer Studies), Certificate (Adult Education), Master of Business Administration (Marketing)","BUS3003 - Managing People &Organisations
+BUS4573 - Advanced Strategic Management
+BUS1303 - Marketing
+BUS4373 - Strategic HRM","Marketing , General Business",9 years Professional+ 5 years teaching,Industry & Teaching experience,True,False,False,False,4.01,False,11,True,False,Marketing,False,BUS1303; BUS3003; BUS4373; BUS4573,4,5.0,9.0,False
+157,200121970,Frances Card,Belfast,FA,Trainee,2015-01-11,,Rob Jenkins,Masters,Master of Business Administration,Business Administration,University of Wollongong,"Certificate (General Business & Info Tech), Master of Business Administration (Business Administration), Bachelor of Applied Science (Business Adm (General)), Diploma (Applied Business Skills), Higher Diploma (Business & Mgt (General))","BUS2303 - Financial Management
+BSD2043 - Practical Accounting",Business Administration,,Industry & Teaching experience,False,False,False,False,1.64,False,5,True,True,General Business,False,BSD2043; BUS2303,2,,,False
+158,LT9020710,Dean Homer,Belfast,FA,Faculty,2011-04-10,,Rob Jenkins,Masters,Master of Arts,Economics,University of National And World Eco,Master of Arts (Economics),"BUS3003 - Managing People &Organisations
+BUS4383 - Performance Management
+BUS4936 - Integrative Industry Project",Human Resources & GeneralBusiness,16 Years of industry & 8 years of teaching Exp,Industry & Teaching experience,True,False,False,False,5.39,False,1,False,False,Human Resources,False,BUS3003; BUS4383; BUS4936,3,8.0,16.0,False
+159,LT9305046,Claire Byrne,Belfast,FA,Faculty,2014-10-13,,Rob Jenkins,Masters,Masters,International Management,American Grad School of Intl Mgmt,"Bachelor of Arts (Politics and Government), Juris Doctor (Law), Masters (International Management)","BUS3103 - Internat Busi Globalisation
+BUS4673 - International Law
+BUS4253 - Law, Ethics and Prof Standards",Law & Business,29 years industry & 7 years Teaching,Industry & Teaching experience,True,False,False,False,1.88,False,3,False,False,Law,False,BUS3103; BUS4253; BUS4673,3,7.0,29.0,False
+160,LT9097904,Liam Robson,Belfast,FA,Faculty,2007-08-12,,Rob Jenkins,Doctorate,Doctorate in Philosophy,Commerce,SCS Viswa Mahavidyalaya,"Bachelor of Commerce (Commerce), Doctorate in Philosophy (Commerce), Bachelor of Science (Accounting), Master of Commerce (Commerce)","BUS4173 - Managerial Accounting II
+BUS2303 - Financial Management
+BUS1503 - Accounting for Managers",Accounting,"9 years professional+ 14years teaching , ACCA,CMA,AICWA",Industry & Teaching experience,True,False,False,False,9.05,False,4,False,False,Accounting & Finance,False,BUS1503; BUS2303; BUS4173,3,14.0,9.0,True
+161,LT9330711,Alun Day,Belfast,FA,Faculty,2015-09-03,,Rob Jenkins,Masters,Master of Business Administration (MBA) and MA (Economics),,"American University-Washington DC, USA and University of Kansas",,"BUS2203 - Business Stats for Managers
+BUS4553 - Strategic Supply Chain Managem
+BUS3406 - Work Related Learning
+BUS4513 - Strat Decisions with Mgt Sc",,,Industry & Teaching experience,True,False,False,False,0.99,False,0,True,False,,False,BUS2203; BUS3406; BUS4513; BUS4553,4,,,False
+162,200022178,Amandeep Nahal,Belfast,FA,Faculty,2012-01-29,,Rob Jenkins,Masters,Executive MBA,Business,Liverpool University,"Higher Diploma (Business Info. Technology), Bachelor of Applied Science (Business Info. Technology), Executive MBA (Business)","BUS1403 - Business Ethics and Corporate
+BUS1003 - Management and Leadership",Management,6 years professional experience,Industry & Teaching experience,False,False,False,False,4.59,False,3,True,False,Management,False,BUS1003; BUS1403,2,,6.0,False
+163,200022732,Sophie Park,Belfast,FA,Faculty,2013-08-14,,Rob Jenkins,Masters,Masters,Quality Management,University of Wollongong,"Bachelor of Applied Science (Business Information Tech), Masters (Quality Management), Higher Diploma (Business Information Tech)","BUS4583 - ISO Standards and Excellence
+BUS4956 - Integrative Industry Project
+BUS4553 - Strategic Supply Chain Managem",Quality Management,5 years professional experience,Industry & Teaching experience,False,False,False,False,3.05,False,3,False,False,Management,False,BUS4553; BUS4583; BUS4956,3,,5.0,False
+164,LT9134534,Fergus Mackie,Belfast,FA,Faculty,2008-08-26,,Rob Jenkins,Doctorate,PhD,International Education,University of Incarnate Word,"Master of Arts (International Relation), Master of Business Administration (Business Administration), PhD (International Education)","BUS3903 - Contemporary Business
+BUS4513 - Strat Decisions with Mgt Sc
+BUS3203 - Strat Mgt Busi Simulation
+BUS4363 - Managing Organisational Change",Management,3years professional+ 7 years teaching,Industry & Teaching experience,True,False,False,False,8.01,False,3,True,False,Management,False,BUS3203; BUS3903; BUS4363; BUS4513,4,7.0,3.0,False
+165,LT9134202,Jenny Hughes,Belfast,FA,Faculty,2008-08-17,,Rob Jenkins,Doctorate,Doctorate in Philosophy,Accounting,Gauhati University,"Bachelor of Commerce (Accounting), Master of Commerce (Accounting), Certificate (Chartered Accountant), Doctorate in Philosophy (Accounting)","BUS4143 - IFRS
+BUS4123 - Auditing
+BUS4916 - Integrative Industry Project
+BUS4163 - Taxation",Accounting,5 years professional+ 14 years Teaching,Industry & Teaching experience,True,False,False,False,8.04,False,4,False,False,Accounting & Finance,False,BUS4123; BUS4143; BUS4163; BUS4916,4,14.0,5.0,False
+166,LT9002105,Ilyas Sabir,Belfast,FA,Faculty,2000-08-12,,Rob Jenkins,Masters,Master of Business Administration,Business Administration,Heriot-Watt University,"Diploma (Secretarial Course), Diploma (Marketing), Bachelor of Arts (Social Studies), Certificate (Marketing), Master of Business Administration (Business Administration)","BUS3406 - Work Related Learning
+BUS4563 - Strategic Marketing Management
+BSD1243 - Retail Operations
+BUS4653 - International Marketing
+BUS4823 - Logistics & Transportation 1",Marketing,13 years professional+ 16 years Teaching,Industry & Teaching experience,True,False,False,False,16.05,False,5,True,False,Marketing,False,BSD1243; BUS3406; BUS4563; BUS4653; BUS4823,5,16.0,13.0,False
+167,LT9001300,Darren Lucas,Belfast,FA,Faculty,1997-09-01,,Rob Jenkins,Doctorate,PhD,Business Administration,Swiss Management Center,"Master of Business Leadership (Business Leadership), PhD (Business Administration), Master of Arts (Psychology)","BUS4573 - Advanced Strategic Management
+BUS3203 - Strat Mgt Busi Simulation",Management,17 years Professional+16 Years Teaching,Industry & Teaching experience,True,False,False,False,19.0,False,3,True,False,Management,False,BUS3203; BUS4573,2,16.0,17.0,False
+168,LT9281421,John P Davis,Belfast,FA,Faculty,2013-12-08,,Rob Jenkins,Masters,Masters,Business Administration,Kent University,"Masters (Business Administration), Bachelor (Management Information System)","BUS3406 - Work Related Learning
+BUS1003 - Management and Leadership",Quality& Strategic Management,4 years professional experience,Industry & Teaching experience,True,False,False,False,2.73,False,2,True,False,Management,False,BUS1003; BUS3406,2,,4.0,False
+169,LT9301202,Amarit Singh,Belfast,FA,Faculty,2014-08-24,,Rob Jenkins,Masters,Master of Business Administration,Business Administration,University of San Agustin,"Master of Business Administration (Business Administration), Post Degree Certificate (Education Instructors Course), Bachelor (Commerce)","BUS4333 - Recruitment and Selection
+BUS4353 - Int Human Resource Management",HR & Management,14 Years Teaching& 4 years industry experianc e,Industry & Teaching experience,True,False,False,False,2.02,False,3,True,False,Human Resources,False,BUS4333; BUS4353,2,14.0,4.0,False
+170,LT9098325,Moses Friday,Belfast,FA,Faculty,2007-08-12,,Rob Jenkins,Doctorate,PhD,Organisation Mgmt IT Mgmt,Capella University,"Master of Science (Public Administration), Bachelor of Science (Public Administration), PhD (Organisation Mgmt IT Mgmt)","BUS4533 - Int'l Quality Mgt System
+BUS1003 - Management and Leadership",Management,5 years teaching Experience,Industry & Teaching experience,True,False,False,False,9.05,False,3,False,False,Management,False,BUS1003; BUS4533,2,5.0,,False
+171,LT9058092,Ed Dsane,Belfast,FA,Faculty,2012-08-26,,Rob Jenkins,Masters,MA in International Business,International Business,Hult International Business School,MA in International Business (International Business),"BUS2303 - Financial Management
+BUS4926 - Integrative Industry Project
+LSS2103 - Personal Finance",International Business,1 year experience,Industry & Teaching experience,True,False,False,False,4.01,False,1,False,False,General Business,False,BUS2303; BUS4926; LSS2103,3,,,False
+172,LT9004706,John Small,Belfast,FA,Faculty,2004-10-25,,Rob Jenkins,Doctorate,PhD,Management,Swiss Management Center,"Master of Business Administration (Information Technology), PhD (Management)","BSD1233 - Ethics in a Retail Environment
+BSD2233 - Retail Marketing
+BSD2213 - Retail Customer Service",Management,"MCSE, MCP,
+9 years Teaching",Industry & Teaching experience,True,False,False,False,11.85,False,2,True,False,Management,False,BSD1233; BSD2213; BSD2233,3,9.0,,False
+173,LT9157143,Murray Moore,Belfast,FA,Faculty,2009-08-08,,Rob Jenkins,Masters,Master of Business Administration,Business Administration,University of Louisville,"Master of Business Administration (Business Administration), Bachelor of Business Admin. (Marketing)","BUS2403 - Innovation & Entrepreneurship
+BUS1203 - Software Apps for Business",General Business/Entrepreneurship,"15 years of professional/management experience, 8 years of teaching experience, CELTA, ICI Practitioner",Industry & Teaching experience,True,False,False,False,7.06,False,2,True,False,General Business,False,BUS1203; BUS2403,2,8.0,15.0,True
+174,LT9276936,Stephen Peach,Belfast,FA,Faculty,2013-08-14,,Rob Jenkins,Doctorate,PhD,Commerce,SNDT Women's University,"Post Graduate Diploma (Accounting & Finance), Bachelor (Accounting & Finance), Masters (Accounting & Finance), PhD (Commerce)","BUS2303 - Financial Management
+BUS1503 - Accounting for Managers
+BUS4133 - Managerial Accounting I",Finance& Accounting,3 years professional+ 14 years Teaching,Industry & Teaching experience,True,False,False,False,3.05,False,4,False,False,Accounting & Finance,False,BUS1503; BUS2303; BUS4133,3,14.0,3.0,False
+175,LT9329001,Rifat Jamil,Belfast,FA,Faculty,2015-08-09,,Rob Jenkins,Doctorate,PhD,Business Administration,California Coast University,"Masters (International Business), PhD (Business Administration)","BUS3003 - Managing People &Organisations
+BUS3406 - Work Related Learning
+BUS4863 - Procurement & Inventory Mgt
+BUS4833 - Manufacturing in Supply Chain",Business Administration,,Industry & Teaching experience,True,False,False,False,1.06,False,2,True,True,General Business,False,BUS3003; BUS3406; BUS4833; BUS4863,4,,,False
+176,LT9001148,Afridi Babany,Belfast,FA,Faculty,1997-03-04,,Rob Jenkins,Masters,Masters of Distance Education,Education,University of Southern Queensland,"Post Graduate Certificate (Teaching), Diploma (Commerce), Masters of Distance Education (Education)","BUS3103 - Internat Busi Globalisation
+BUS3406 - Work Related Learning
+BUS1003 - Management and Leadership
+BUS4373 - Strategic HRM",Management,2 years professional +30 years teaching,Industry & Teaching experience,True,False,False,False,19.49,False,3,False,False,Management,False,BUS1003; BUS3103; BUS3406; BUS4373,4,30.0,2.0,False
+177,LT9305052,Kris Aslett,Belfast,FA,Faculty,2014-10-12,,Rob Jenkins,Masters,Master of Commerce,Finance,University of the Punjab,"Masters (Business), Master of Commerce (Finance), Bachelor of Commerce (Commerce)","BUS4183 - Corporate Finance
+BUS4683 - Middle East Devt. & Logistics
+BUS4233 - Financial Assets and Markets
+BUS4663 - International Trade",Finance,8 years teaching & 4 years industry,Industry & Teaching experience,True,False,False,False,1.89,False,3,False,False,Accounting & Finance,False,BUS4183; BUS4233; BUS4663; BUS4683,4,8.0,4.0,False
+178,LT9001194,Harold J H Patteson,Belfast,FA,Faculty,2007-02-11,,Rob Jenkins,Doctorate,PhD,Business Administration,Swiss Management Center,"PhD (Business Administration), Diploma (Islamic Banking), Bachelor (Arts), Master of Business Administration (Business Administration), Mast of Applied Finance (Finance)","BUS4283 - Islamic Finance and Banking
+BUS4223 - Retail Finance and Banking
+LSS2103 - Personal Finance
+BUS4263 - Corp Finance and Banking","Finance , Marketing and General Business",6 years of Industry Experience and 19 Years of Teaching,Industry & Teaching experience,True,False,False,False,9.55,False,5,True,False,Accounting & Finance,False,BUS4223; BUS4263; BUS4283; LSS2103,4,19.0,6.0,False
+179,LT9000895,Gary Arthur Hughes,Belfast,FA,Faculty,1996-08-09,,Rob Jenkins,Masters,Master of Management,Management,Birla Institute of Tech & Sc.,"Master of Business Administration (Management), Master of Management (Management), Certificate (Economics)","BUS4183 - Corporate Finance
+BUS4153 - Financial Accounting II
+BUS4113 - Financial Accounting I
+BUS3203 - Strat Mgt Busi Simulation",Management,4 year professional experience +21 years Teaching,Industry & Teaching experience,True,False,False,False,20.06,False,3,True,False,Management,False,BUS3203; BUS4113; BUS4153; BUS4183,4,21.0,4.0,False
+180,,Richard Oyedeji,Belfast,FA,Faculty,2016-08-14,,Rob Jenkins,Doctorate,PhD in Business Administration,Finance,Nova Southern University,"Bachelor(marketing), Masters( Business Education and Agribusiness Administration)","Money and Banking, Investment Analysis, Cost Accounting, Financial Mgt",Finance,10 years professional experience + 6 years teaching,Industry & Teaching experience,False,False,False,False,0.05,True,2,True,True,Accounting & Finance,True,,0,6.0,10.0,False
+181,LT9000176,Sarah Davies,Glasgow,FA,Faculty,1990-01-20,,Sean Woods,Masters,Master of Business Administration,Finance,University of Leicester,"Master of Business Administration (Finance), Bachelor of Business Admin. (Business Administration), Certificate (CELTA), Diploma (English)","BUS4143 - IFRS
+BUS4173 - Managerial Accounting II
+BUS4153 - Financial Accounting II
+BUS4113 - Financial Accounting I
+BUS4133 - Managerial Accounting I","Accounting, Finance and General Business","32 years teaching experience, 2 years professional experience CELTA",Industry & Teaching experience,True,False,False,False,26.61,False,4,True,False,Accounting & Finance,False,BUS4113; BUS4133; BUS4143; BUS4153; BUS4173,5,32.0,2.0,True
+182,LT9304980,Ryan Chow,Glasgow,FA,Faculty,2014-10-01,,Sean Woods,Masters,Master of Business Administration,Executive MBA,RMIT University,"Post Graduate Diploma (Human Resource Management), Bachelor (Information Systems Management), Master of Business Administration (Executive MBA), Graduate Certificate (Tertiary Teaching and Learning)","BUS3406 - Work Related Learning
+BUS1403 - Business Ethics and Corporate
+BUS1203 - Software Apps for Business
+BUS4353 - Int Human Resource Management",General Business,"10 years experience in Business / IT, 11 years teaching experience",Industry & Teaching experience,True,False,False,False,1.92,False,4,True,False,General Business,False,BUS1203; BUS1403; BUS3406; BUS4353,4,11.0,,False
+183,LT9305874,Aldo Schram,Glasgow,FA,Faculty,2015-01-18,,Sean Woods,Masters,Master of Management,International Business,Massey University,"Certificate of Completion (Television Production), Certificate (Adult Education), PGD in Business Administration (Management), Bachelor (Comm. Mgt & Journalism Studies), Master of Management (International Business)","BUS2403 - Innovation & Entrepreneurship
+BUS3406 - Work Related Learning
+BUS4373 - Strategic HRM",General Business,"8 years teaching experience
+14 years industry experience",Industry & Teaching experience,True,False,False,False,1.62,False,5,True,False,General Business,False,BUS2403; BUS3406; BUS4373,3,14.0,14.0,False
+184,LT9002050,Rina Borda,Glasgow,FA,Faculty,2000-08-17,,Sean Woods,Masters,Master of Education,Education,University of Adelaide,"Master of Education (Education), Diploma (Education)","BSD1253 - Arabic Retail Environment
+BUS2913 - Sustaining Cultural Identity",General Business,"20 Years Teaching Experience. ICDL Certified Professional Trainer (CTPP) - GCC Foundations. Leadership and Training Certified Trainer - Phi Theta Kapa International Honor Society - USA. Vocational and Educational Training (VET) Assessment Module, Certificate IV Workplace Training - Australia. Khalifa Fund Entrepreneurs Trainer, Khalifa Fund - UAE.",Industry & Teaching experience,True,False,False,False,16.04,False,2,False,False,General Business,False,BSD1253; BUS2913,2,20.0,,True
+185,LT9138114,Dena Odle,Leeds,FA,Faculty,2009-01-25,,Sean Woods,Doctorate,PhD,E-Commerce,Northcentral University,"Master of Business Administration (Business Administration), PhD (E-Commerce), Bachelor of Science (Animal Science), Post Graduate Certificate (Educating/Teaching Adult), Master of Arts (Media Communications), Master of Arts (International Relation), Master of Arts (International Business)","BUS4163 - Taxation
+BUS4353 - Int Human Resource Management
+BUS2103 - Operations Management
+BUS3203 - Strat Mgt Busi Simulation","General Business, International Business, E-Business","13 years professional prior work experience VP and COO St Charles drilling, 12 years teaching experience, PGCE-TTL, CAGS eCom, CAGS eBusn, Wharton GFD, CWD/PI (Groundwater Industry), Delta Mu Delta Publishing Excellence Award",Industry & Teaching experience,True,False,False,False,7.6,False,7,True,False,Information Systems,False,BUS2103; BUS3203; BUS4163; BUS4353,4,12.0,13.0,True
+186,LT9251178,Johnie Purtell,Leeds,FA,Faculty,2012-08-26,,Sean Woods,Masters,Master of Business Administration,Business Administration,Roosevelt University,Master of Business Administration (Business Administration),"BUS3406 - Work Related Learning
+LSS2103 - Personal Finance
+BUS4323 - Career Development Planning",General Business,"Cert IV - Australia, PP&C License",Industry & Teaching experience,True,False,False,False,4.01,False,1,True,False,General Business,False,BUS3406; BUS4323; LSS2103,3,,,False
+187,LT9135225,Wai Siemens,Leeds,FA,Faculty,2008-09-16,,Sean Woods,Masters,Master of Business Administration,Management,McGill University,"Bachelor of Arts (Psychology), Master of Business Administration (Management)","BUS2203 - Business Stats for Managers
+BUS4213 - Financial Quantitative Methods
+BUS4513 - Strat Decisions with Mgt Sc
+BUS4653 - International Marketing",General Business,"11 years teaching experience, 7 years profesional management experience",Industry & Teaching experience,True,False,False,False,7.96,False,2,True,False,General Business,False,BUS2203; BUS4213; BUS4513; BUS4653,4,11.0,7.0,False
+188,LT9160480,Bernadine Carvalho,Leeds,FA,Faculty,2010-01-09,,Sean Woods,Masters,Master of Commerce,Business Marketing,University of Mumbai (Bombay),"Master of Commerce (Business Marketing), Bachelor (Commerce)","BSD1233 - Ethics in a Retail Environment
+BSD1223 - Marketing Principles
+BUS1303 - Marketing
+BUS4813 - Supply Chain Concept/Practices
+BUS4643 - Cross Cultural Management",General Business,"Approximate 14 Yrs Industrial Experience including positions held at management level. More than 15.5 Years Teaching Experience. Internal verifier for HND BTEC edexcel UK. Descriptor and outcomes based learning practitioner from 2001 to 2009. Program manager for HND BTEC Syallabus from 2006 to 2009. Program developer, module writer, leader and tender writer. Program manager, coordinator and certified developer for the Retailing program Bahrain. 2006 in association with EFI International Australia.",Industry & Teaching experience,True,False,False,False,6.64,False,2,False,False,General Business,False,BSD1223; BSD1233; BUS1303; BUS4643; BUS4813,5,15.5,,True
+189,LT9017832,Ebonie Moak,Leeds,FA,Trainee,2014-09-01,,Sean Woods,Bachelor,Bachelor of Applied Science,Business Adm (Hum Resources),Kings College London,"Bachelor of Applied Science (Business Adm (Hum Resources)), Higher Diploma (Business Management)",BSD2213 - Retail Customer Service,HR and Entrepreneurship,3 years Student Services Administration,Industry & Teaching experience,True,False,False,False,2.0,False,2,False,False,Human Resources,False,BSD2213,1,,,False
+190,LT9017549,Owen Dauber,Leeds,FA,Faculty,2012-02-19,,Sean Woods,Bachelor,Bachelor of Applied Science,Information Management,Kings College London,"Bachelor of Applied Science (Information Management), Higher Diploma (Info. Admin. Concentration)",BUS1003 - Management and Leadership,General Business,2Year in National Bank of Fujairah & 4 years in Student and Academic Services Department,Industry & Teaching experience,True,False,False,False,4.53,False,2,False,False,General Business,False,BUS1003,1,,,False
+191,LT9017546,Myrtis Cerniglia,Leeds,FA,Trainee,2014-09-01,,Sean Woods,Bachelor,Bachelor of Applied Science,Information Management,Kings College London,"Bachelor of Applied Science (Information Management), Higher Diploma (Info. Admin. Concentration)",BSD2023 - Software Applications II,Human Resource Management,1 & 1/2 Years in Industrial Experience,Industry & Teaching experience,True,False,False,False,2.0,False,2,False,False,Human Resources,False,BSD2023,1,,,False
+192,200008197,Katelyn Hylton,Leeds,FA,Trainee,2007-04-29,,Sean Woods,Masters,Master of Science,Organizational Excellence,Loughborough University,"Higher Diploma (Information Administration), Master of Science (Organizational Excellence), Bachelor of Applied Science (Information Management)","BUS3003 - Managing People &Organisations
+BSD2013 - Introduction to Human Resource",Managing People and Organizations,"8 year experience in Student and Academic Services, CELTA",Industry & Teaching experience,False,False,False,False,9.34,False,3,False,False,Management,False,BSD2013; BUS3003,2,,,True
+193,LT9134987,Malia Cromley,Leeds,FA,Faculty,2008-09-03,,Sean Woods,Masters,Master of Business Administration,General Management,Manuel L.Quezon University,"Bachelor of Business Admin. (Marketing), Master of Business Administration (General Management)","BSD2213 - Retail Customer Service
+BUS1003 - Management and Leadership
+LSS2103 - Personal Finance
+GND1022 - Intro to Community Service
+BUS1303 - Marketing",General Business,"13 Years Teaching Experience, Certificate in Teaching Profession, Mini CELTA",Industry & Teaching experience,True,False,False,False,7.99,False,2,True,False,General Business,False,BSD2213; BUS1003; BUS1303; GND1022; LSS2103,5,13.0,,True
+194,LT9051665,Drucilla Moos,Leeds,FA,Trainee,2014-11-16,,Sean Woods,Bachelor,Bachelor (Applied Science) in Business administration( Human Resources ),,Stanford University,"Bachelor (Applied Science), Higher Diploma (Applied Science)",,General Business,"2 years as recruitment officer in Al Sharq Hospital.
+2 years in Fujairah General Directorate in the Department of
+strategic planning and personal development.",Industry & Teaching experience,True,False,False,False,1.79,False,2,False,False,General Business,False,,0,,,False
+195,LT9022443,Deane Bagnell,Leeds,FA,Faculty,2005-08-27,,Sean Woods,Masters,Master of Science,Strategic Business & IT,University of Portsmouth,"Master of Science (Strategic Business & IT), Bachelor of Science (Economics)","BUS3103 - Internat Busi Globalisation
+BSD2222 - Retailing Project I","General Business, Business Ethics, HR","10 years of industry experience and 4 Years Teaching Experience, CELTA,",Industry & Teaching experience,True,False,False,False,11.01,False,2,False,False,Human Resources,False,BSD2222; BUS3103,2,4.0,10.0,True
+196,LT9134029,Roosevelt Ngo,Leeds,FA,Faculty,2008-08-10,,Sean Woods,Masters,Master of Science,Engineering,Technical University Denmark,"Bachelor of Science (Mechanical Engineering), Master of Science (Engineering)","BUS2003 - Business and Commercial Law
+BUS4313 - Empl Relations UAE Labour Law
+BSD1243 - Retail Operations
+BUS4663 - International Trade",General Business,"7 years Teaching Experience, 14 years of professional management experience, Harvard Certificate in Teaching for Understanding",Industry & Teaching experience,True,False,False,False,8.06,False,2,False,False,General Business,False,BSD1243; BUS2003; BUS4313; BUS4663,4,7.0,14.0,True
+197,LT9160552,Beatriz Zehr,Leeds,FA,Faculty,2010-01-10,,Sean Woods,Masters,Master of Business Administration,Business Administration,University of Phoenix,"Bachelor of Business Admin. (Finance), Master of Business Administration (Business Administration)","BUS4183 - Corporate Finance
+BUS2303 - Financial Management
+BUS3406 - Work Related Learning
+BUS1503 - Accounting for Managers",General Business,"11 Years Teaching Experience, 10 Years of professional/management experience. Instructional Skills Workshop Certificate, 2010",Industry & Teaching experience,True,False,False,False,6.64,False,2,True,False,General Business,False,BUS1503; BUS2303; BUS3406; BUS4183,4,11.0,10.0,True
+198,LT9017604,Glynis Haigh,Leeds,FA,Faculty,2011-09-04,,Sean Woods,Bachelor,Bachelor of Applied Science,Information Management,Kings College London,"Higher Diploma (Information Administration), Bachelor of Applied Science (Information Management)",,General Business,5 years experience in administration,Industry & Teaching experience,True,False,False,False,4.99,False,2,False,False,General Business,False,,0,,,False
+199,LT9159154,Joetta Tamayo,Leeds,FA,Faculty,2011-08-21,,Sean Woods,Masters,Master of Business Administration,Management Information System,Arab Academy for Sci & Tech,"Master of Business Administration (Management Information System), Cert in CELTA (CELTA), Bachelor of Business Admin. (Management Information System)","BUS3913 - Emotional Intelligence for Bus
+BUS3406 - Work Related Learning
+BSD2033 - Basic Accounting",General Business,"17 Years of Teaching Experience, 9 years of Management and Business experience in HR & IT training and Project Management for Executives and Academic professionals.",Industry & Teaching experience,True,False,False,False,5.03,False,3,True,False,General Business,False,BSD2033; BUS3406; BUS3913,3,17.0,9.0,False
+200,LT9307792,Rheba Kyker,Leeds,FA,Faculty,2015-02-22,,Sean Woods,Masters,Master of Philosophy,Management,Cambridge University,"MA Psychology (Psychology), Master of Philosophy (Management), Master of Arts (), Bachelor (Management Science), Masters (Management Science)","BUS3003 - Managing People &Organisations
+BUS4936 - Integrative Industry Project
+BUS2903 - Logistics & Supply Chain Mgmnt",Management,,Industry & Teaching experience,True,False,False,False,1.52,False,5,False,True,Management,False,BUS2903; BUS3003; BUS4936,3,,,False
+201,,Christel Halls,Leeds,FA,Faculty,2016-08-14,,Chris Peters,Doctorate,PhD,Advance Accounting,Northcentral University,"Bachelor( Accounting(, Masters( MBA-Accounting)","Financial & Managerial Accounting, Auditing and Advance Accounting",Accounting,20 years professional experience + 3 years teaching. Certifications_ CPA- Virginia and CGMA,Certification,False,False,False,False,0.05,True,2,True,False,Accounting & Finance,True,,0,3.0,20.0,True
+202,,Celesta Kinne,Leeds,Chair,Faculty,2016-08-14,,Tony Emmanuel,Doctorate,PhD,Management Sciences,Walden University,"Bachelor(Library Arts), Masters( MBA)",HRM and Management courses,Management,6 years professional experience + 21 years tecahing and active researcher. Curriculum development and accreditation background,Researcher/Curriculum Development,False,False,False,False,0.05,True,2,True,False,Management,True,,0,21.0,6.0,False
+203,LT9307227,Libbie Thronson,Bolton,FA,Faculty,2015-01-29,,Ian Westwood,Masters,Master of Philosophy,Commerce,University of Madras,"Master of Philosophy (Commerce), Masters (Finance)","BUS4183 - Corporate Finance
+BUS2303 - Financial Management
+BUS3903 - Contemporary Business
+BUS3406 - Work Related Learning
+BUS4133 - Managerial Accounting I",Accounting & Finance and Business Administration,18 years of higher education teacing experience and 3 years of industrrial experience,Industry & Teaching experience,True,False,False,False,1.59,False,2,False,False,Accounting & Finance,False,BUS2303; BUS3406; BUS3903; BUS4133; BUS4183,5,,,False
+204,LT9160581,Brett Bischof,Bolton,FA,Faculty,2010-01-09,,Ian Westwood,Masters,International Business &Market,International Marketing,University of Strathclyde,"Bachelor of Accounting (Economics), International Business &Market (International Marketing), Master of Business Administration (Business Administration)","BUS2203 - Business Stats for Managers
+BUS3003 - Managing People &Organisations
+BUS2903 - Logistics & Supply Chain Mgmnt",International Marketing,,Industry & Teaching experience,True,False,False,False,6.64,False,3,True,True,Marketing,False,BUS2203; BUS2903; BUS3003,3,,,False
+205,LT9300548,Kristopher Raco,Bolton,FA,Faculty,2014-08-17,,Ian Westwood,Masters,Master of Business,Business,University of Newcastle,"Bachelor (Education), Master of Business (Business)","BUS2403 - Innovation & Entrepreneurship
+BUS3406 - Work Related Learning
+BUS2003 - Business and Commercial Law
+BUS1203 - Software Apps for Business
+BUS2103 - Operations Management
+BUS2903 - Logistics & Supply Chain Mgmnt",Transport and Logistics / Business Administration /Management/Software Applications and General Business,"10 Years Transport and Logistics Industry Experience
+20 Years Teaching Experience",Industry & Teaching experience,True,False,False,False,2.04,False,2,False,False,Management,False,BUS1203; BUS2003; BUS2103; BUS2403; BUS2903; BUS3406,6,20.0,20.0,False
+206,LT9098607,Maricela Burkart,Bolton,FA,Faculty,2007-08-29,,Ian Westwood,Masters,Master of Business Administration,Business Administration,NelsonMandela Metropolitan Unv,Master of Business Administration (Business Administration),"BUS4956 - Integrative Industry Project
+BUS3406 - Work Related Learning
+BUS4513 - Strat Decisions with Mgt Sc
+BUS3203 - Strat Mgt Busi Simulation",HR and General Business,"16 years of higher education Teaching Experience, 1 year of Industry experience , 4 years of High school teaching; Lead Auditor in (ISO/IEC20000-1:2011-IT Service Management; ISO/IEC27001:2005-Information Security Management; ISO22301:2012-Business Continuity Management; ISO9001:2008-Quality Management)",Industry & Teaching experience,True,False,False,False,9.01,False,1,True,False,Human Resources,False,BUS3203; BUS3406; BUS4513; BUS4956,4,16.0,1.0,False
+207,LT9100760,Tiera Haskin,Bolton,FA,Faculty,2008-02-08,,Ian Westwood,Masters,Mast of Applied Finance,Finance,Macquarie University,"Certificate (Management), Mast of Applied Finance (Finance), Master of Business Administration (Business Administration), Diploma (Management)","BUS4563 - Strategic Marketing Management
+BUS4513 - Strat Decisions with Mgt Sc
+BUS1503 - Accounting for Managers
+BUS4543 - Quality Management Tools",Finance,,Industry & Teaching experience,True,False,False,False,8.56,False,4,True,True,Accounting & Finance,False,BUS1503; BUS4513; BUS4543; BUS4563,4,,,False
+208,LT9328934,Brittny Kratz,Bolton,FA,Faculty,2015-08-09,,Ian Westwood,Masters,Masters,Global Human Resource Mngt,University of Liverpool,"Masters (Global Human Resource Mngt), Masters (Commerce)","BUS2403 - Innovation & Entrepreneurship
+BUS4533 - Int'l Quality Mgt System
+BUS1303 - Marketing
+BUS2903 - Logistics & Supply Chain Mgmnt",Global Human Resource Mngt,,Industry & Teaching experience,True,False,False,False,1.06,False,2,False,True,Human Resources,False,BUS1303; BUS2403; BUS2903; BUS4533,4,,,False
+209,LT9000683,Brain Sherrill,Birmingham,FA,Faculty,1995-08-14,,Jayne Radford,Masters,Master of Science,Educational Leadership,University of Leicester,"Certificate (TEFL), Master of Science (Educational Leadership), Certificate (Teaching), Bachelor of Business (Marketing)","BUS3003 - Managing People &Organisations
+BUS3913 - Emotional Intelligence for Bus",General Business,"20+ years work experience, 5+ years professional work experience",Industry & Teaching experience,True,False,False,False,21.05,False,4,False,False,General Business,False,BUS3003; BUS3913,2,,20.0,False
+210,,Oliva Urman,Birmingham,FA,Faculty,2016-08-14,,Jayne Radford,Doctorate,PhD,Economics,"University of Pretoria, South Africa","Bachelor( Statistics and Econometrics), Masters( Econometrics)","Micro and Macroeconomics, Statistics, Econometrics",Economics,8 years profesional experience + 8 years teaching and has good research training.,Researcher,False,False,False,False,0.05,True,2,False,False,Economics,True,,0,8.0,,False
+211,,Eneida Gonser,Birmingham,FA,Faculty,2016-08-14,,Jayne Radford,Doctorate,PhD,Management Information System,Argosy University,"Bachelor( Computer Science), Masters( Computer Science)","Datbase Programming, Business Intelligence, System Analysis",Management Information System,6 years professional experience + 8 years teaching.,Industry & Teaching experience,False,False,False,False,0.05,True,2,False,False,Information Systems,True,,0,8.0,6.0,False
+212,LT9284583,Kary Florian,Oxford,FA,Trainee,2014-05-04,,Jayne Radford,Bachelor,Bachelor,Statistics,Kent University,Bachelor (Statistics),Faculty Trainee/MBA in Progress,General Business,,Trainee,True,False,False,False,2.33,False,1,False,False,General Business,False,,0,,,False
+213,LT9126903,Shana Quayle,Oxford,FA,Trainee,2014-04-06,,Jayne Radford,Bachelor,Bachelor of Applied Science,Business Adm (Hum Resources),Harvard University,"Bachelor of Applied Science (Business Adm (Hum Resources)), Higher Diploma (Business Adm (Hum Resources))",Faculty Trainee/MBA in Progress,General Business,,Trainee,True,False,False,False,2.4,False,2,False,False,General Business,False,,0,,,False
+214,LT9307268,Camellia Ovellette,Oxford,FA,Faculty,2015-02-01,,Jayne Radford,Doctorate,PhD,Commerce,Oxford University,"Bachelor (Commerce), Post Graduate Diploma (Business), Master of Philosophy (Management), Masters (Management Accounting), PhD (Commerce)","BUS4623 - International Business Finance
+BUS2303 - Financial Management
+BUS4163 - Taxation
+BUS4133 - Managerial Accounting I",Accounting,20+ Industry and 10+ years teaching,Industry & Teaching experience,True,False,False,False,1.58,False,5,False,False,Accounting & Finance,False,BUS2303; BUS4133; BUS4163; BUS4623,4,10.0,,False
+215,LT9001277,Kimber Upshaw,Oxford,FA,Faculty,2009-08-16,2015-12-17,Jayne Radford,Doctorate,PhD,Social Science,Tilburg University,"PhD (Social Science), Bachelor of General Studies (General Studies), Master of Arts (Educational Leadership)","BUS3406 - Work Related Learning
+BUS3203 - Strat Mgt Busi Simulation
+BUS4343 - Training and Development",General Business / HR,15+ years teaching experience; 6 years work experience in HR,Industry & Teaching experience,True,False,False,True,6.34,False,3,False,False,Human Resources,False,BUS3203; BUS3406; BUS4343,3,15.0,6.0,False
+216,LT9211510,Thelma Smock,Oxford,FA,Faculty,2013-02-05,,Jayne Radford,Masters,Executive MBA,Strategic Management,Higher Colleges of Technolgy,"Bachelor (Computer & Information Science), Executive MBA (Strategic Management)",BUS3003 - Managing People &Organisations,General Business / Accounting / Statistics,1 year work experience,Industry & Teaching experience,True,False,False,False,3.57,False,2,True,False,Accounting & Finance,False,BUS3003,1,,1.0,False
+217,LT9001641,Brendon Devita,Oxford,FA,Faculty,1999-01-31,,Jayne Radford,Masters,Master of Commerce,Marketing,University of New South Wales,"Master of Commerce (Marketing), Diploma (Marketing), Bachelor in Economics (Economics)","BUS4966 - Integrative Industry Project
+BUS1303 - Marketing
+BUS2913 - Sustaining Cultural Identity",General Business / Marketing,14+ years teaching experience; 8 years work experience product management and marketing,Industry & Teaching experience,True,False,False,False,17.58,False,3,False,False,Marketing,False,BUS1303; BUS2913; BUS4966,3,14.0,8.0,False
+218,LT9059323,Awilda Blaise,Oxford,FA,Faculty,2007-04-01,,Jayne Radford,Masters,Executive MBA,Strategic Management,Harvard University,"Bachelor of Science (Network Engineering), Executive MBA (Strategic Management)","BUS2003 - Business and Commercial Law
+BUS1003 - Management and Leadership",General Business,,Industry & Teaching experience,True,False,False,False,9.42,False,2,True,False,General Business,False,BUS1003; BUS2003,2,,,False
+219,LT9160531,Tynisha Hamernik,Oxford,FA,Faculty,2010-01-10,,Jayne Radford,Masters,Master of Business Administration,Business Administration,Troy University,"Master of Business Administration (Business Administration), Bachelor of Business Mgmnt (Business Management)","BUS1403 - Business Ethics and Corporate
+LSH2143 - Leadership Communication
+BUS4643 - Cross Cultural Management",General Business / Management,"5+ years teaching, 20+ years work experience in sales",Industry & Teaching experience,True,False,False,False,6.64,False,2,True,False,Management,False,BUS1403; BUS4643; LSH2143,3,5.0,20.0,False
+220,LT9304442,Heriberto Milholland,Oxford,FA,Faculty,2014-09-21,,Jayne Radford,Doctorate,PhD,Marketing,University of Alberta,"Bachelor (Political Science), Masters (Mgt and Public Administration), PhD (Marketing)","BUS3103 - Internat Busi Globalisation
+BUS1103 - Economics for Managers
+BUS1303 - Marketing",General Business/Management-Marketing,"10+ Years Teaching experience, 25+ years Business and Marketing Management, Professional Certified Trainer",Industry & Teaching experience,True,False,False,False,1.94,False,3,False,False,Marketing,False,BUS1103; BUS1303; BUS3103,3,10.0,25.0,True
+221,LT9304975,Luise Hagwood,Oxford,FA,Faculty,2014-10-13,,Jayne Radford,Doctorate,PhD,Business Administration,Batangas State University,"Master of Business Administration (Business Management), PhD (Business Administration), Bachelor of Science (Business Management), Bachelor of Arts (Political Science)","BUS4683 - Middle East Devt. & Logistics
+BUS4563 - Strategic Marketing Management
+BUS1003 - Management and Leadership
+BUS1303 - Marketing",Managemment,"10+ Years Teaching, 8 Years industry experience (Banking)",Industry & Teaching experience,True,False,False,False,1.88,False,4,True,False,Management,False,BUS1003; BUS1303; BUS4563; BUS4683,4,10.0,8.0,False
+222,LT9127072,Deandra Evensen,Oxford,FA,Trainee,2014-04-06,,Jayne Radford,Bachelor,Bachelor of Applied Science,Business Adm (Hum Resources),Harvard University,"Bachelor of Applied Science (Business Adm (Hum Resources)), Higher Diploma (Business Adm (Hum Resources))",Graduate Trainee/MBA in Progress,General Business,,Industry & Teaching experience,True,False,False,False,2.4,False,2,False,False,General Business,False,,0,,,False
+223,LT9061279,Leopoldo Helsel,Oxford,FA,Faculty,2007-01-07,,Jayne Radford,Masters,Executive MBA,Strategic Management,Harvard University,"Executive MBA (Strategic Management), Bachelor of Science (Information Systems)","BUS2403 - Innovation & Entrepreneurship
+BUS1303 - Marketing",General Business,started teaching in Sept 2013; work experience in IT support services for 3+ years,Industry & Teaching experience,True,False,False,False,9.65,False,2,True,False,General Business,False,BUS1303; BUS2403,2,,,False
+224,LT9062712,Jerome Lansing,Oxford,FA,Faculty,2007-03-28,,Jayne Radford,Masters,Master of Business Administration,Business Administration,York University,"Bachelor of Education (Eng. Lang. & Lit. Geography), Bachelor of Arts (English), Master of Business Administration (Business Administration)","BUS4533 - Int'l Quality Mgt System
+BUS4673 - International Law
+BUS1503 - Accounting for Managers",General Business,9+ years teaching experience; 5+ years work experience in real estate and business development,Industry & Teaching experience,True,False,False,False,9.43,False,3,True,False,General Business,False,BUS1503; BUS4533; BUS4673,3,9.0,5.0,False
+225,LT9301293,Venita Defelice,Oxford,FA,Faculty,2014-08-17,,Jayne Radford,Masters,Master of Business Administration,Innovative Management,Coventry University,"Bachelor (Commerce), Cert. in Mgmt Accounting (Accounting & Finance), Master of Business Administration (Innovative Management), Certificate (Computer Programming)","BUS2203 - Business Stats for Managers
+BUS4183 - Corporate Finance
+BUS4113 - Financial Accounting I",Accounting/Finance/Management,"8 Years teaching, 6 years industry (Finance) Professional Certificate in Business Accounting",Industry & Teaching experience,True,False,False,False,2.04,False,4,True,False,Accounting & Finance,False,BUS2203; BUS4113; BUS4183,3,8.0,6.0,True
+226,,Werner Zirkle,Oxford,FA,Faculty,2016-08-14,,Jayne Radford,Doctorate,PhD,Management,University of Nice,"Bachelor( Business Studies), Masters( Management)","Leadership, Intro to HRM, Performance Mgt, Organizational Behaviour",Management and HRM,7 years Professional+ 6 years teaching. Member of Research and Exam Committee,Researcher,False,False,False,False,0.05,True,2,False,False,Human Resources,True,,0,6.0,7.0,False
+227,,Crystle Lamay,Oxford,FA,Faculty,2016-08-14,,Jayne Radford,Doctorate,PhD in Business Administration,Management,"Tbilisi State University, Georgia","Bachelor( Applied Maths), Master( MBA)","International Business, strategic Mgt, Training & Development, Leadership",Management and HRM,16 years professional experience + 4 years teaching,Industry & Teaching experience,False,False,False,False,0.05,True,2,True,False,Human Resources,True,,0,4.0,16.0,False
+228,,Farah Linneman,Oxford,FA,Faculty,2016-08-14,,Jayne Radford,Doctorate,PhD,Organization and Management,Capella University,"Bachelor( Communication(, Masters( Finance and HRM)","HRM, strategic Staffing, Compensation and Benefit, International HRM",HRM,"16 years professional experience + 7 years teaching. Certifications: Senior Certified Professional(SCP), Global Professional IN Human Resources(GPHR), Advance Online Systems. Also Curriculum development experience.",Certification/Curriculum Development,False,False,False,False,0.05,True,2,False,False,Human Resources,True,,0,7.0,16.0,True
+229,,Shenita Rimes,Oxford,FA,Faculty,2016-08-14,,Jayne Radford,Doctorate,PhD in Business Administration,Business Leadership,Grenoble Ecole de Management,Bachelor( FInance) Masters(Supply Chain Management),"Supply Chain, Operations Mgt, Entrepreneurship",Management,16 years professional experience + 4 years teaching,Industry & Teaching experience,False,False,False,False,0.05,True,1,True,False,Management,True,,0,4.0,16.0,False
+230,,Assunta Batchelor,Oxford,FA,Faculty,2016-08-14,,Jayne Radford,Doctorate,PhD in Business Administration,Accounting & Finance,"Universitidad Azteca, Mexico","Bachelor( Accounting & Finance), Masters( Manageemnt Science, Accounting & Finance)",Accounting and Finance courses,Accounting & Finance,15 years professional experience + 4 years teaching(Online course design and delivery) and active researcher.,Researcher,False,False,False,False,0.05,True,2,True,False,Accounting & Finance,True,,0,4.0,15.0,False
+231,,Carrie Keasler,Oxford,FA,Faculty,2016-08-14,,Jayne Radford,Doctorate,PhD,HRM and Organizational Behaviour,Cardiff Metropolian University,"Bachelor( Economics), Masters( MBA)","HRM, Corporate Strategy, Business Strategy",HRM,16 years professional (consulting) experience + 16 years teaching and active researcher,Researcher,False,False,False,False,0.05,True,2,True,False,Human Resources,True,,0,16.0,16.0,False
+232,LT9001206,Twanda Chumbley,Southampton,FA,Faculty,1997-08-09,,Ian Westwood,Masters,Master of Business Administration,Business Administration,Waikato University,"Master of Business Administration (Business Administration), Master of Science (Social Studies), Bachelor of Management Studies (Accounting)","BUS3103 - Internat Busi Globalisation
+BUS3903 - Contemporary Business
+BUS3406 - Work Related Learning
+BUS4113 - Financial Accounting I
+BUS4123 - Auditing
+BUS4163 - Taxation
+BUS1503 - Accounting for Managers",Accounting and General Business,"20 years government and industry experience in New Zealand and Australia.Member of the Institute of Chartered Accountants in New Zealand.
+23 Years experience teaching at tertiary level.",Industry & Teaching experience,True,False,False,False,19.06,False,3,True,False,Accounting & Finance,False,BUS1503; BUS3103; BUS3406; BUS3903; BUS4113; BUS4123; BUS4163,7,23.0,20.0,True
+233,LT9305072,Klaus Pontius,Southampton,FA,Faculty,2014-10-19,,Ian Westwood,Masters,Master of Business Administration,Business Administration,Open University,"Bachelor (Geology), Master of Business Administration (Business Administration), Masters (Geology)","BUS4583 - ISO Standards and Excellence
+BUS4553 - Strategic Supply Chain Managem
+BUS4563 - Strategic Marketing Management
+BUS3406 - Work Related Learning
+BUS4573 - Advanced Strategic Management
+BUS1403 - Business Ethics and Corporate
+BUS2103 - Operations Management",OB/HR/ MKT/General Management,10 years of Industry Experience and 14 years of Teaching Experience. Both at Undergraduate and Postgraduate levels.,Industry & Teaching experience,True,False,False,False,1.87,False,3,True,False,Human Resources,False,BUS1403; BUS2103; BUS3406; BUS4553; BUS4563; BUS4573; BUS4583,7,14.0,10.0,False
+234,LT9300994,Roselyn Paulos,Southampton,FA,Faculty,2014-08-17,,Ian Westwood,Masters,Master of Business Administration,Business Administration,Yarmouk University,"Master of Business Administration (Business Administration), Bachelor (Chemical Engineering)","BUS4956 - Integrative Industry Project
+BUS3406 - Work Related Learning
+BUS1003 - Management and Leadership
+BUS4373 - Strategic HRM
+BUS2903 - Logistics & Supply Chain Mgmnt",Business Administration/Strategic Management/oroduction operation,8 years industrial experience;5 years in production line; 3 years as branch manager. 7 years higher education teaching experience.,Industry & Teaching experience,True,False,False,False,2.04,False,2,True,False,Management,False,BUS1003; BUS2903; BUS3406; BUS4373; BUS4956,5,7.0,,False
+235,LT9329697,Celina Huls,Leicester,FA,Faculty,2015-08-11,,Betty Adewuyi,Masters,Master of Business Administration,Business Administration,University of Saskatchewan,"Bachelor (Chemical Engineering), Master of Business Administration (Business Administration)","BUS2003 - Business and Commercial Law
+BUS1403 - Business Ethics and Corporate",Business Administration,,Industry & Teaching experience,True,False,False,False,1.06,False,2,True,True,General Business,False,BUS1403; BUS2003,2,,,False
+236,LT9004790,Eleonora Banas,Leicester,FA,Faculty,2004-02-06,,Betty Adewuyi,Masters,Master of Business Administration,E-Commerce,University of Kent,"Bach of Information Technology (Information Technology), Master of Business Administration (E-Commerce)","BUS2203 - Business Stats for Managers
+BUS3903 - Contemporary Business
+BUS4513 - Strat Decisions with Mgt Sc",Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,12.57,False,2,True,False,Management,False,BUS2203; BUS3903; BUS4513,3,,5.0,False
+237,LT9301247,Luetta Rittenhouse,Leicester,FA,Faculty,2014-08-17,,Betty Adewuyi,Doctorate,PhD,Management,Banasthali Vidyapith,"Bachelor of Arts (English Literature), PhD (Management), Master of Arts (Public Administration), Master of Business Administration (Human Resource Management)","BUS3003 - Managing People &Organisations
+BUS1003 - Management and Leadership
+BSD2013 - Introduction to Human Resource
+BUS4373 - Strategic HRM",HR and Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,2.04,False,4,True,False,Human Resources,False,BSD2013; BUS1003; BUS3003; BUS4373,4,,5.0,False
+238,LT9309282,Yanira Kreger,Leicester,FA,Faculty,2015-04-01,,Betty Adewuyi,Masters,Master of Commerce,Advanced Info Systems & Mgt,University of New South Wales,"Post Degree Certificate (Teaching & Learning), Master of Commerce (Advanced Info Systems & Mgt), Post Graduate Diploma (Marketing), Bachelor (Marketing), Post Degree Certificate (Educational Studies)","BUS4533 - Int'l Quality Mgt System
+BUS4543 - Quality Management Tools
+BUS1303 - Marketing",Advanced Info Systems & Mgt,,Industry & Teaching experience,True,False,False,False,1.42,False,5,False,True,Other,False,BUS1303; BUS4533; BUS4543,3,,,False
+239,LT9231283,Matt Slovak,Leicester,FA,Faculty,2012-01-29,,Betty Adewuyi,Masters,Master of Business Administration,Human Resource Management,University of Western Sydney,"Certificate (Management Information System), Bachelor in Economics (Economics), Master of Business Administration (Human Resource Management), Post Graduate Certificate (Project Management), Post Degree Certificate (Training & HR Management)","BUS4553 - Strategic Supply Chain Managem
+BUS2903 - Logistics & Supply Chain Mgmnt
+BUS2103 - Operations Management","Projects Management, Logistics & Supply Chain Management","Project Management Institute: Certified Practitioner with Prince 2
+Introductory PMBOK (Project Management Body of Knowledge)
+Six Sigma: Green BeltCertificate IV in Training & Assessments (TAA40104) Australian Business Academy (ABRA & NTIS) 1. PMP Project Management Certification",Certification,True,False,False,False,4.59,False,5,True,False,Management,False,BUS2103; BUS2903; BUS4553,3,,,True
+240,LT9236711,Beulah Amey,Leicester,FA,Faculty,2012-02-12,,Betty Adewuyi,Masters,Master of Arts,Marketing Management,University of Derby,"Bachelor (Management), Master of Arts (Marketing Management), Higher Diploma (Hospitality Management)","BUS1303 - Marketing
+BUS3203 - Strat Mgt Busi Simulation",Marketing Management & Hospitality,14 years teaching experience,Industry & Teaching experience,True,False,False,False,4.55,False,3,False,False,Marketing,False,BUS1303; BUS3203,2,14.0,,False
+241,LT9001804,Erika Ridge,Leicester,FA,Faculty,1999-08-14,,Betty Adewuyi,Masters,Master of Education Technology,Educational Technology,University of Southern Queensland,"Master of Education Technology (Educational Technology), Bachelor (Marketing Management)","BUS4153 - Financial Accounting II
+BUS4113 - Financial Accounting I
+BUS1503 - Accounting for Managers",Accounting,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,17.05,False,2,False,False,Accounting & Finance,False,BUS1503; BUS4113; BUS4153,3,,5.0,False
+242,LT9301281,Lizette Rouillard,Leicester,FA,Faculty,2014-08-17,,Betty Adewuyi,Masters,"Masters (Business Administration), Master of Philosophy (Business)",,Maastricht School of Management,"Masters (Business Administration), Bachelor (Business), Master of Philosophy (Business)","BUS3406 - Work Related Learning
+BUS4573 - Advanced Strategic Management
+BSD2222 - Retailing Project I
+BSD2067 - Business Work Placement
+BUS2103 - Operations Management",Business Administration,"Certified in team- based learning (USA), Certified in Neuro Linguistic Programming (Canada), Certified in outcomes assessment according to the national qualifications framework in the UAE (UOS)",Industry & Teaching experience,True,False,False,False,2.04,False,3,True,False,General Business,False,BSD2067; BSD2222; BUS2103; BUS3406; BUS4573,5,,,True
+243,LT9308980,Lynn Lightle,Leicester,FA,Faculty,2015-03-15,,Betty Adewuyi,Doctorate,PhD,Management,Royal Melbourne Inst. of Tech,"PhD (Management), Bachelor (Accounting & Finance), Graduate Certificate (Tertiary Teaching and Learning), Masters (Business)","BUS3003 - Managing People &Organisations
+BUS1203 - Software Apps for Business",Management,,Industry & Teaching experience,True,False,False,False,1.46,False,4,False,True,Management,False,BUS1203; BUS3003,2,,,False
+244,LT9328815,Shon Agena,Leicester,FA,Faculty,2015-08-09,,Betty Adewuyi,Doctorate,Doctorate,,London South Bank University,,"BUS2303 - Financial Management
+BUS4123 - Auditing",,,Industry & Teaching experience,True,False,False,False,1.06,False,0,False,False,,False,BUS2303; BUS4123,2,,,False
+245,LT9257386,Alfonso Spina,Leicester,FA,Faculty,2013-01-27,,Olu Ebenezer,Masters,Masters,Law,Eötvös Loránd University,"Post Graduate Diploma (Legal Studies), Masters (Law)","BUS4313 - Empl Relations UAE Labour Law
+BUS2003 - Business and Commercial Law
+BUS4673 - International Law",Business Law,Certificate in Teaching Methodology in Higher Education. Hungarian Bar Exam. Specialist in European Law,Industry & Teaching experience,True,False,False,False,3.59,False,2,False,False,Law,False,BUS2003; BUS4313; BUS4673,3,,,True
+246,LT9301614,Lizzie Gomez,Leicester,FA,Adjunct Faculty,2015-08-23,2015-12-17,Olu Ebenezer,,,,,"Bachelor (Accounting), Masters (Business)",BSD2033 - Basic Accounting,Finance and Accounting,"More than 5 years work experience, CPA (California, USA)",Industry & Teaching experience,True,False,False,True,0.32,False,2,False,False,Accounting & Finance,False,BSD2033,1,,5.0,True
+247,LT9217802,Lahoma Baumgarten,Leicester,FA,Faculty,2011-08-14,,Olu Ebenezer,Masters,MA in Teaching,Education,University of London,"Bachelor of Arts (Business studies), MA in Teaching (Education)","BUS2403 - Innovation & Entrepreneurship
+BUS4563 - Strategic Marketing Management
+BSD2252 - Retailing Project II",Entrepreneurship,GTC,Industry & Teaching experience,True,False,False,False,5.05,False,2,False,False,Other,False,BSD2252; BUS2403; BUS4563,3,,,False
+248,,Hermila Dailey,Leicester,FA,Faculty,2016-08-14,,Betty Adewuyi,Doctorate,PhD in Business Management,Accounting,"Philippine Christian University, UAE","Bachelor( Accounting), Masters( MBA)","Managerial Accounting, Taxation, Performance Mgt",Accounting,11 years professional experience+ 4 teaching experience. Certifications- Registered Cost Accountant(UK) and Accounting Technician(UK),Certification,False,False,False,False,0.05,True,2,True,False,Accounting & Finance,True,,0,,11.0,False
+249,,Kali Tarrant,Leicester,FA,Faculty,2016-08-14,,Betty Adewuyi,Doctorate,PhD,Accounting,Amman Arab University,"Bachelor( Accounting & Auditing), Masters( MBA- Accounting & Auditing)",Accounting and Auditing courses,Accounting & Auditing,"5 years professional experience + 19 years teaching (Online course design and delivery). Training and Executive Education background. Certifications- Certified Manangement Account- CMA, Institute of Management Accountants- IMA.",Certification,False,False,False,False,0.05,True,2,True,False,Accounting & Finance,True,,0,19.0,5.0,True
+250,,Edda Hoggard,Leicester,FA,Faculty,2016-08-14,,Betty Adewuyi,Doctorate,PhD,Accounting,"Panteion University, Greece","Bachelor( Accounting & Finance), Masters( Accounting & Finance)","Finance & Financial Markets, Audit and Internal Controls, International Finance,.",Accounting & Finance,4.5 years professional experience + 16 years tecahing experience and active reseracher. Experience in Innovation Unit.,Industry & Teaching experience,False,False,False,False,0.05,True,2,False,False,Accounting & Finance,True,,0,16.0,4.5,False
+251,LT9231160,Tianna Simmons,Cambridge,FA,Faculty,2011-08-14,,Betty Adewuyi,Masters,Master of Business Administration,Business Management,University of Santo Tomas,"Master of Business Administration (Business Management), Bachelor of Science (Business Management)","BUS3903 - Contemporary Business
+BUS3406 - Work Related Learning
+BUS3003 - Managing People &Organisations
+BUS1003 - Management and Leadership",Economics,Licensed Agriculturist,Industry & Teaching experience,True,False,False,False,5.05,False,2,True,False,Economics,False,BUS1003; BUS3003; BUS3406; BUS3903,4,,,False
+252,LT9301291,Nathan Vaccaro,Cambridge,FA,Faculty,2014-10-12,,Betty Adewuyi,Masters,Master of Business Administration,Business Administration,University of Western Ontario,"Bachelor of Arts (Economics), Master of Business Administration (Business Administration)","BUS4143 - IFRS
+BUS4173 - Managerial Accounting II
+BSD2043 - Practical Accounting
+BUS4123 - Auditing
+LSS2103 - Personal Finance",Accounting,Certified Management Accountant (CMA); Chartered Financial Analyst (CFA); Certified Financial Planner (CFP); More than 5 years work experience,Industry & Teaching experience,True,False,False,False,1.89,False,2,True,False,Accounting & Finance,False,BSD2043; BUS4123; BUS4143; BUS4173; LSS2103,5,,5.0,True
+253,LT9133435,Phylicia Bodkin,Cambridge,FA,Faculty,2008-08-02,,Betty Adewuyi,Masters,Master of Business Administration,Business Administration,American University of Beirut,"Diploma (Teaching), Master of Business Administration (Business Administration), Post Degree Certificate (Management Accounting), Bachelor of Business Admin. (Business Administration)","BUS4163 - Taxation
+BUS4133 - Managerial Accounting I",Accounting,CMA,Industry & Teaching experience,True,False,False,False,8.08,False,4,True,False,Accounting & Finance,False,BUS4133; BUS4163,2,,,True
+254,LT9328806,Dell Rosenburg,Cambridge,FA,Faculty,2015-08-09,,Betty Adewuyi,Masters,Master's Degree in Public Relations and Press Office Management,,Universitat Autònoma de Barcelona,,"BSD2263 - Socially Responsible Retailing
+BUS1303 - Marketing",,,Industry & Teaching experience,True,False,False,False,1.06,False,0,False,False,,False,BSD2263; BUS1303,2,,,False
+255,LT9010813,Vertie Mcinnis,Cambridge,FA,Faculty,2004-08-14,,Betty Adewuyi,Masters,Master of Science,Tourism Tourist & Hotel Mgt.,Alexandria University,"Bachelor of Science (Tourism & Hotels), Master of Science (Tourism Tourist & Hotel Mgt.)","BUS3103 - Internat Busi Globalisation
+BUS2913 - Sustaining Cultural Identity",Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,12.05,False,2,False,False,Management,False,BUS2913; BUS3103,2,,5.0,False
+256,950001122,Dian Edgington,Cambridge,FA,Trainee,2014-05-25,,Betty Adewuyi,Bachelor,Bachelor of Applied Science,Business Adm (Hum Resources),Dubai Women's College,"Bachelor of Applied Science (Business Adm (Hum Resources)), Diploma (Applied Business), Certificate (General Business), Higher Diploma (Business & Mgt (Hum Resources)), Bachelor of Education (Career Advising & Counseling)",,Business Adm (Hum Resources),,Industry & Teaching experience,False,False,False,False,2.27,False,5,False,True,General Business,False,,0,,,False
+257,LT9157057,Evette Pinion,Cambridge,FA,Faculty,2009-08-01,,Olu Ebenezer,Masters,Master of Business Administration,Business Administration,University of Western,"Bachelor of Business Admin. (Business Administration), Master of Business Administration (Business Administration)","BUS4383 - Performance Management
+BUS1203 - Software Apps for Business
+BUS3203 - Strat Mgt Busi Simulation",Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,7.08,False,2,True,False,Management,False,BUS1203; BUS3203; BUS4383,3,,5.0,False
+258,LT9278023,Tosha Dudash,Cambridge,FA,Faculty,2013-08-18,,Olu Ebenezer,Masters,Master of Business Administration,Business Administration,University of Huddersfield,"Post Graduate Diploma (Research), Master of Business Administration (Business Administration), Masters (Marketing), Bachelor of Science (Computer & Information System)","BUS2403 - Innovation & Entrepreneurship
+BUS2003 - Business and Commercial Law
+BUS2103 - Operations Management",Operations Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,3.04,False,4,True,False,Management,False,BUS2003; BUS2103; BUS2403,3,,5.0,False
+259,LT9280275,Aretha Platter,Cambridge,FA,Adjunct Faculty,2015-08-23,2015-12-17,Olu Ebenezer,,,,,"Masters (Finance), Bachelor (Accounting & Finance), Post Degree Certificate ()",BUS1503 - Accounting for Managers,,,Industry & Teaching experience,True,False,False,True,0.32,False,3,False,False,,False,BUS1503,1,,,False
+260,LT9001889,Concha Britto,Cambridge,FA,Adjunct Faculty,2015-08-23,2015-12-17,Olu Ebenezer,,,,,"Bachelor (English Language & Literature), Masters (Computer Science), PhD (Computing)",BUS1203 - Software Apps for Business,"Computing, Business",More than 5 years work experience; certified as an applied instructor in innovations,Industry & Teaching experience,True,False,False,True,0.32,False,3,False,False,Information Systems,False,BUS1203,1,,5.0,True
+261,LT9257800,Akiko Coker,Cambridge,FA,Faculty,2013-02-23,,Olu Ebenezer,Masters,Master of Business Administration,Business Administration,Chifley Business School,Master of Business Administration (Business Administration),"BUS3103 - Internat Busi Globalisation
+BUS3406 - Work Related Learning
+BUS1303 - Marketing",Marketing,Certificate III for Professional Workplace Coaches,Industry & Teaching experience,True,False,False,False,3.52,False,1,True,False,Marketing,False,BUS1303; BUS3103; BUS3406,3,,,True
+262,LT9282786,Christin Lytton,Cambridge,FA,Adjunct Faculty,2015-08-23,2015-12-17,Olu Ebenezer,Masters,Maters of Philosophy (Economics),,University of Madras,"Masters (Economics), Bachelor (Economics), Masters (Economics)","BSD2033 - Basic Accounting
+BUS1503 - Accounting for Managers",Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,True,0.32,False,3,False,False,Management,False,BSD2033; BUS1503,2,,5.0,False
+263,LT9272805,Hyon Leal,Cambridge,FA,Faculty,2013-08-18,,Olu Ebenezer,Masters,Master of Business Administration,Risk Management & FS Analysis,University College Dublin,"Bachelor of Arts (Italian and Classical Studies), Master of Business Administration (Risk Management & FS Analysis), Higher Diploma (Education)","BUS4623 - International Business Finance
+BUS4183 - Corporate Finance
+BUS4916 - Integrative Industry Project",Finance,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,3.04,False,3,True,False,Accounting & Finance,False,BUS4183; BUS4623; BUS4916,3,,5.0,False
+264,LT9328998,Samuel Hilburn,Cambridge,FA,Faculty,2015-08-09,,Olu Ebenezer,Doctorate,Doctorate,,Case Western Reserve University,,"BUS4683 - Middle East Devt. & Logistics
+BUS2203 - Business Stats for Managers",,,Industry & Teaching experience,True,False,False,False,1.06,False,0,False,False,,False,BUS2203; BUS4683,2,,,False
+265,LT9020241,Ingrid Dehaan,Cambridge,FA,Trainee,2014-05-19,,Olu Ebenezer,Bachelor,Bachelor of Applied Science,eBusiness Management,Sharjah Women's College,"Bachelor of Applied Science (eBusiness Management), Higher Diploma (Business & Mgt (Hum Resources))","BSD2263 - Socially Responsible Retailing
+BUS2913 - Sustaining Cultural Identity
+BUS4343 - Training and Development",Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,2.29,False,2,False,False,Management,False,BSD2263; BUS2913; BUS4343,3,,5.0,False
+266,LT9254486,Tiesha Sergi,Cambridge,FA,Faculty,2012-09-09,,Olu Ebenezer,Masters,Master of Arts,Economics,Clemson University,"Master of Arts (Economics), Bachelor (Political Science), Bachelor (Economics)","BUS2303 - Financial Management
+LSS2103 - Personal Finance",More than 5 years work experience,BUS-2303_(Financial Management): 3 Course Credits,Industry & Teaching experience,True,False,False,False,3.98,False,3,False,False,Other,False,BUS2303; LSS2103,2,,,False
+267,LT9025733,Chi Bashir,Cambridge,FA,Faculty,2008-08-03,,Olu Ebenezer,Masters,Master of Business Administration,Management,Amberton University,"Master of Business Administration (Management), Bachelor of Business Admin. (Management Science)","BUS2303 - Financial Management
+BUS4113 - Financial Accounting I
+BUS1503 - Accounting for Managers",Finance,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,8.08,False,2,True,False,Accounting & Finance,False,BUS1503; BUS2303; BUS4113,3,,5.0,False
+268,LT9101464,Terrie Komar,Cambridge,FA,Faculty,2014-11-02,,Olu Ebenezer,Masters,Master of Business Administration,Business Administration,Birla Institute of Tech & Sc.,Master of Business Administration (Business Administration),"BSD2023 - Software Applications II
+BUS1003 - Management and Leadership",Business Administration,,Industry & Teaching experience,True,False,False,False,1.83,False,1,True,True,General Business,False,BSD2023; BUS1003,2,,,False
+269,LT9277043,Deandrea Laforest,Cambridge,FA,Faculty,2013-08-18,,Olu Ebenezer,Masters,Master of Business Administration,Agricultural Economics,University of Guelph,"Bachelor (Sociology), Graduate Diploma (Management), Master of Business Administration (Agricultural Economics)","BSD2233 - Retail Marketing
+BUS3406 - Work Related Learning
+BSD2067 - Business Work Placement
+BSD1223 - Marketing Principles",Management,"More than 5 Years work experience, qualified security trader (Canadian Securities Institute)",Industry & Teaching experience,True,False,False,False,3.04,False,3,True,False,Management,False,BSD1223; BSD2067; BSD2233; BUS3406,4,,5.0,False
+270,LT9216228,Theodore Zilnicki,Cambridge,FA,Faculty,2011-01-30,,Olu Ebenezer,Doctorate,PhD,Management,Birla Institute of Tech & Sc.,"Master of Business Administration (Marketing), Bachelor (Commerce), PhD (Management)","BUS2203 - Business Stats for Managers
+BUS4363 - Managing Organisational Change",Human Resources Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,5.59,False,3,True,False,Human Resources,False,BUS2203; BUS4363,2,,5.0,False
+271,LT9309277,Charlotte Lafortune,Cambridge,FA,Faculty,2015-03-30,,Olu Ebenezer,Masters,Master of Science,Occupational Psychology,University of London,"PhD (Psychology), Master of Science (Occupational Psychology)","BUS4333 - Recruitment and Selection
+BUS3903 - Contemporary Business
+BUS1403 - Business Ethics and Corporate",Occupational Psychology,,Industry & Teaching experience,True,False,False,False,1.42,False,2,False,True,Other,False,BUS1403; BUS3903; BUS4333,3,,,False
+272,LT9276996,Blanche Carolan,Cambridge,FA,Faculty,2013-08-18,,Olu Ebenezer,Masters,Master of Science,Energy Management,University of Ulster,"Master of Business Administration (Business Administration), Master of Science (Energy Management)","BUS4583 - ISO Standards and Excellence
+BUS3103 - Internat Busi Globalisation
+BUS2403 - Innovation & Entrepreneurship",Entrepreneurship & Project Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,3.04,False,2,True,False,Management,False,BUS2403; BUS3103; BUS4583,3,,5.0,False
+273,LT9258013,Sigrid Malveaux,Cambridge,FA,Faculty,2014-08-19,,Olu Ebenezer,Masters,Master of Science,Management,University of the Punjab,"Masters (Business Economics), Master of Science (Management)","BUS1203 - Software Apps for Business
+LSS2013 - The World of Work",Business and Career Related Courses,More than 5 years work experience; Certified Train the Trainer,Industry & Teaching experience,True,False,False,False,2.03,False,2,False,False,General Business,False,BUS1203; LSS2013,2,,5.0,True
+274,LT9309285,Trista Mcmurry,Cambridge,FA,Faculty,2015-04-01,,Olu Ebenezer,Doctorate,PhD,Business Marketing,European University,"PhD (Business Marketing), Bachelor (Applied Mathematics), Masters (Marketing)","BUS3103 - Internat Busi Globalisation
+BUS3203 - Strat Mgt Busi Simulation",Business Marketing,,Industry & Teaching experience,True,False,False,False,1.42,False,3,False,True,Marketing,False,BUS3103; BUS3203,2,,,False
+275,LT9328812,Nancie Deemer,Cambridge,FA,Faculty,2015-08-09,,Olu Ebenezer,Doctorate,Doctorate,,Arab Academy for Science and Technology and Maritime,,"BUS3003 - Managing People &Organisations
+BUS1303 - Marketing",,,Industry & Teaching experience,True,False,False,False,1.06,False,0,False,False,,False,BUS1303; BUS3003,2,,,False
+276,LT9255309,Codi Ebarb,Cambridge,FA,Faculty,2012-10-14,,Olu Ebenezer,Masters,Master of Business Administration,Business Administration,University of Madras,"Higher Diploma (Computer Integrated Management), Post Graduate Certificate (Further Education & Training), Master of Business Administration (Business Administration), Bachelor (Microbiology), Post Graduate Certificate (Education), Post Degree Certificate (Computerized Accounts)","BUS2003 - Business and Commercial Law
+BSD2213 - Retail Customer Service
+BSD1243 - Retail Operations",Management,More than 5 years work experience,Industry & Teaching experience,True,False,False,False,3.88,False,6,True,False,Management,False,BSD1243; BSD2213; BUS2003,3,,5.0,False
+277,LT9157082,Jeanne Espinoza,Cambridge,FA,Faculty,2009-08-02,,Olu Ebenezer,Doctorate,PhD,Business Administration,Swiss Management Center,"Bachelor of Arts (Business studies), PhD (Business Administration), Master of Arts (Hospitality Management)","BUS3903 - Contemporary Business
+BUS1403 - Business Ethics and Corporate
+BUS1003 - Management and Leadership",Management,"HCIMA, CTHCM",Industry & Teaching experience,True,False,False,False,7.08,False,3,True,False,Management,False,BUS1003; BUS1403; BUS3903,3,,,False
+278,LT9307987,Bobbie Brazil,Cambridge,FA,Faculty,2015-08-09,,Olu Ebenezer,Doctorate,Doctorate,,Universita' degli Studi di Ferrara,"PhD (Economics), Masters (International Relation), Bachelor (Business Finance), A Level (Science Education)",,,,Industry & Teaching experience,True,False,False,False,1.06,False,4,False,False,,False,,0,,,False
+279,,Lorine Lawalin,Cambridge,FA,Faculty,2016-08-14,,Olu Ebenezer,Doctorate,PhD in Middle eastern and Islamic Studies,Islamic Nanking and Finance,Durham University,"Bachelor( Finance), Masters( Finance)","Islamic Risk Mgt, Islamic Portfolio Mgt, Islamic Banking Operations, Islamic Finance",Finance and Islamic Finance,3 years professional experience + 16 years teaching and active researcher. Curriculum Development experience.,Researcher/Curriculum Development,False,False,False,False,0.05,True,2,False,False,Accounting & Finance,True,,0,16.0,3.0,False
+280,,Cami Wiegand,Cambridge,FA,Faculty,2016-08-14,,Olu Ebenezer,Doctorate,Economics and Business,Economics,"South East European University, Macedonia","Bachelor( Political Science), Masters( European Union Economics)","intro to Economics, EU laws and Regulations, Organizational Behaviour","Economics, policy and general business course",9 years professional experience+ 11 years teaching and active researcher.,Researcher,False,False,False,False,0.05,True,2,False,False,Economics,True,,0,11.0,9.0,False
+281,,Alan Sheely,Cambridge,FA,Faculty,2016-08-14,,Olu Ebenezer,Doctorate,Management Science,Marketing,"University of Economics, Krakow, Poland","Bachelor( Foreign Languages), Masters( American Bsuiness Culture & Marketing)","Marketing Management, Marketing Research, Consumer Behaviour",Marketing,16 years professional( consulting) experience + 19 years teaching and active researcher. Curriculum development and research publishing experience,Researcher/Curriculum Development,False,False,False,False,0.05,True,2,False,False,Marketing,True,,0,19.0,16.0,False
+282,,Allison Gall,Cambridge,FA,Faculty,2016-08-14,,Olu Ebenezer,Doctorate,PhD,HRM,"University of Mauritus, Mauritus","Bachelor( Economics), Masters( Industrial Relations & Personnel Mgt)","HRM, SHRM, Performance and Reward Mgt, Research Methodology",HRM,"14 years professional experience + 9 years teaching and active researcher. Certifications: CIPD, Case Study Methods, Research Methods",Certification/Researcher,False,False,False,False,0.05,True,2,False,False,Human Resources,True,,0,9.0,14.0,True
+283,,Myles Tena,Cambridge,FA,Faculty,2016-08-14,,Olu Ebenezer,Doctorate,PhD,Economic Sociology,"University of San Paulo, Brazil","Bachelor(Economics), Masters( Industrial Engineering)",Economics and Management,"Financial Mgt, Project Mgt, Entrepreneurial Finance",12 years professional experience + 11 years teaching and active researcher,Researcher,False,False,False,False,0.05,True,2,False,False,Accounting & Finance,True,,0,11.0,12.0,False
+284,,Dessie Burruss,Cambridge,FA,Faculty,2016-08-14,,Olu Ebenezer,Doctorate,PhD in Public Policy and Administration,Management and Financial Mgt,Virginia Commonwealth University,"Bachelor( Civil Engineering), Masters(Civil Engineering and MBA)","Leadership, Organizational Design and Behaviour, Investments, corporate Finance",Finance and Management,16 years professional experience +11 year teaching and active researcher. Accreditation background,Researcher,False,False,False,False,0.05,True,2,True,False,Accounting & Finance,True,,0,11.0,16.0,False

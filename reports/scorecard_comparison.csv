@@ -1,0 +1,13 @@
+dimension,metric,before,after,change
+Completeness,Populated cells in core fields,93.9,96.5,2.6
+Completeness,Records with all core fields populated,62.7,77.8,15.1
+Uniqueness,"Records with a unique, non-placeholder ID",85.2,85.2,0.0
+Uniqueness,Records that are not exact duplicates,100.0,100.0,0.0
+Validity,IDs matching 'LT' + 7 digits,83.5,83.5,0.0
+Validity,Parseable join dates,99.6,99.6,0.0
+Validity,Qualification level in controlled list,77.8,97.9,20.1
+Validity,Title in controlled list,0.0,100.0,100.0
+Validity,Location in reference list,94.4,100.0,5.6
+Consistency,Text cells without stray or non-breaking spaces,93.6,100.0,6.4
+Timeliness,Joined on or before end of term 201510,85.2,85.2,0.0
+Integrity,Line managers found in the file,0.0,0.0,0.0
