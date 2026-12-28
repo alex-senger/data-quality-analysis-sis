@@ -5,11 +5,9 @@ import pytest
 from data_quality_analysis_sis import build_feature_matrix, clean, load_raw, quality_scorecard
 from data_quality_analysis_sis.cleaning import (
     LOCATIONS,
-    PROFESSIONAL_YEARS,
-    TEACHING_YEARS,
     clean_cell,
     course_codes,
-    extract_years,
+    extract_experience,
     map_qualification_level,
 )
 
@@ -57,11 +55,25 @@ def test_course_codes_handles_format_variants():
         ("1 year professional experience + 24 years teaching", 24, 1),
         ("4.5 years professional experience + 16 years tecahing experience", 16, 4.5),
         ("16 Years of industry & 8 years of teaching Exp", 8, 16),
+        ("Years of teaching Exp: 12\nYears of Industry Exp -5", 12, 5),
+        ("23 years teaching Experience\n3 years Industry Experience", 23, 3),
+        ("7+ years Teaching/Corporate Training experience 10+ years Professional / Management experience", 7, 10),
+        ("Work experience-19 years,\nTeaching -8 years.", 8, 19),
+        ("Industry experience - 10 years Teaching experience 5 years.", 5, 10),
+        ("20 professional experience + 5 teaching", 5, 20),
     ],
 )
-def test_extract_years(text, teaching, professional):
-    assert extract_years(text, TEACHING_YEARS) == teaching
-    assert extract_years(text, PROFESSIONAL_YEARS) == professional
+def test_extract_experience(text, teaching, professional):
+    assert extract_experience(text) == (teaching, professional)
+
+
+def test_extract_experience_leaves_missing_values_empty():
+    teaching, professional = extract_experience(
+        "years of teaching experience: 34 years of professional/management experience: -"
+    )
+    assert teaching == 34
+    assert np.isnan(professional)
+    assert np.isnan(extract_experience(np.nan)).all()
 
 
 def test_clean_keeps_all_records(raw, cleaned):
