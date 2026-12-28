@@ -64,16 +64,24 @@ DISCIPLINES = [
     ("General Business", r"business|commerce|mba"),
 ]
 
-_GAP = r"[^.,;+\n\d]{0,40}?"  # words between a number and its keyword
-TEACHING_YEARS = [
-    r"teaching experience\s*[:\-]?\s*(?:more than\s*)?(\d+)",
-    rf"(\d+(?:\.\d+)?)\s*\+?\s*(?:plus\s+)?years?\b{_GAP}te(?:ac|ca)h",
+# Experience is written as "Years of teaching experience: 12" (label first) or
+# "12 years teaching" (number first). The spelling variants cover typos in the file.
+_KIND = r"\b(?:(?P<teaching>te(?:ac|ca)\w*)|(?P<professional>(?:prof|industr|corporate|manage|mgmt|work|consult)\w*))"
+_YEARS = r"(?:u?years?|yrs?)\b"
+_NUMBER = r"(?P<years>\d{1,2}(?:\.\d+)?)(?![\d.]*\d)"
+_LABEL_VALUE = rf"(?:more than\s*)?{_NUMBER}\s*\+?(?:\s*{_YEARS}(?!\s+of))?"
+LABEL_FIRST = [
+    # "Years of teaching experience: 12"; also matches when the value is absent
+    rf"(?<![\d+])(?<![\d+]\s)(?<!plus\s)\b{_YEARS}\s+(?:of\s+)?{_KIND}[^:\d\n]{{0,40}}?\bexp\w*\s*[:\-–]?\s*(?:{_LABEL_VALUE})?",
+    # "Work experience-19 years", "Teaching -8 years"
+    rf"{_KIND}(?:[^:\d\n;,+]{{0,40}}?\bexp\w*[^:\d\n;,.+]{{0,40}}?)?\s*[:\-–]\s*{_LABEL_VALUE}",
+    # "Industry experience 4 years" at the start of a line or segment
+    rf"(?:^|[\n;])\s*{_KIND}\s+exp\w*\s+{_LABEL_VALUE}",
 ]
-PROFESSIONAL_YEARS = [
-    r"(?:professional|management|industry|corporate|work) experience\s*[:\-]?\s*(\d+)",
-    rf"(\d+(?:\.\d+)?)\s*\+?\s*(?:plus\s+)?years?\b{_GAP}"
-    r"(?:professional|industry|corporate|management|work|consult)",
-]
+NUMBER_FIRST = (
+    rf"(?<![\d.])(?<!\d/){_NUMBER}\s*\+?\s*"
+    rf"(?:(?:plus\s+)?{_YEARS}[^.,;+\n\d]{{0,40}}?|(?<=[\s+])){_KIND}"
+)
 CERTIFICATION = (
     r"\b(?:CPA|ACCA|CIMA|CMA|GCMA|ACMA|CIPD|PGCE|CELTA|CFA|PMP|Chartered|"
     r"Certified|Certification|Certificate)\b"
@@ -119,13 +127,25 @@ def course_codes(text) -> list[str]:
     return sorted({f"{prefix}{number}" for prefix, number in COURSE_CODE.findall(text)})
 
 
-def extract_years(text, patterns: list[str]) -> float:
+def extract_experience(text) -> tuple[float, float]:
+    """Return (teaching, professional) years; the first value of each kind wins."""
+    years = {"teaching": np.nan, "professional": np.nan}
     if not isinstance(text, str):
-        return np.nan
-    for pattern in patterns:
-        if match := re.search(pattern, text, flags=re.IGNORECASE):
-            return float(match.group(1))
-    return np.nan
+        return years["teaching"], years["professional"]
+
+    def record(match: re.Match) -> str:
+        kind = "teaching" if match["teaching"] else "professional"
+        if match["years"] and np.isnan(years[kind]):
+            years[kind] = float(match["years"])
+        return " ; "
+
+    # Remove each labelled value once read, so its number is not paired with the next label.
+    for pattern in LABEL_FIRST:
+        while match := re.search(pattern, text, flags=re.IGNORECASE):
+            text = text[: match.start()] + record(match) + text[match.end() :]
+    for match in re.finditer(NUMBER_FIRST, text, flags=re.IGNORECASE):
+        record(match)
+    return years["teaching"], years["professional"]
 
 
 def _replace_all(series: pd.Series, fixes: dict) -> pd.Series:
@@ -241,8 +261,7 @@ def parse_courses(df: pd.DataFrame) -> pd.DataFrame:
 def parse_experience(df: pd.DataFrame) -> pd.DataFrame:
     out = df.copy()
     text = out["other_certification"]
-    out["teaching_years"] = text.map(lambda t: extract_years(t, TEACHING_YEARS))
-    out["professional_years"] = text.map(lambda t: extract_years(t, PROFESSIONAL_YEARS))
+    out[["teaching_years", "professional_years"]] = [extract_experience(t) for t in text]
     out["has_professional_cert"] = text.str.contains(CERTIFICATION, case=False, regex=True, na=False)
     return out
 
