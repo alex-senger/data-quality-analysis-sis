@@ -1,90 +1,140 @@
-# Data quality analysis of an SIS faculty list
+<div align="center">
 
-This repo holds the code for a mid-module assignment. A student information system (SIS) will use `SIS_Faculty-List.csv` to prime ML-based management reporting. The code assesses the file's data quality, plans the cleansing steps, and cleans the file into an ML-ready feature matrix.
+# data-quality-analysis-sis
+
+**Data quality coursework: profiling, cleaning, and ML preparation of a university faculty list.**
+
+<p>
+  <img alt="Python 3.14+" src="https://img.shields.io/badge/Python-3.14%2B-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="pandas 3" src="https://img.shields.io/badge/pandas-3-150458?style=flat-square&logo=pandas&logoColor=white">
+  <img alt="scikit-learn 1.10+" src="https://img.shields.io/badge/scikit--learn-1.10%2B-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img alt="uv" src="https://img.shields.io/badge/managed%20with-uv-261230?style=flat-square">
+</p>
+
+Code for the mid-module assignment *Data Quality Analysis as a Precursor to Machine
+Learning Activities*.
+
+</div>
+
+---
+
+A student information system (SIS) is due to feed ML-based insights into its
+management reporting, but one of its source files has significant quality issues.
+This project measures those issues, cleans the file, and turns it into a numeric
+feature matrix.
+
+## Contents
 
 | Assignment task | Where |
-|---|---|
-| 1. Data quality analysis | [`notebooks/01_data_quality_assessment.ipynb`](notebooks/01_data_quality_assessment.ipynb) |
-| 2. Cleansing measures (outline) | [`notebooks/02_cleaning.ipynb`](notebooks/02_cleaning.ipynb), Task 2 |
-| 3. Pandas / scikit-learn commands | [`notebooks/02_cleaning.ipynb`](notebooks/02_cleaning.ipynb), Task 3 |
-| 4. Clean-up and degree of success | [`notebooks/02_cleaning.ipynb`](notebooks/02_cleaning.ipynb), Task 4 |
+| --- | --- |
+| 1. Data quality analysis | [`01_data_quality_assessment.ipynb`](notebooks/01_data_quality_assessment.ipynb) |
+| 2. Cleansing measures | [`02_cleaning.ipynb`](notebooks/02_cleaning.ipynb), Task 2 |
+| 3. Pandas / scikit-learn commands | [`02_cleaning.ipynb`](notebooks/02_cleaning.ipynb), Task 3 |
+| 4. Clean-up and degree of success | [`02_cleaning.ipynb`](notebooks/02_cleaning.ipynb), Task 4 |
 
-## Repository layout
+---
 
-```
-data/
-  raw/SIS_Faculty-List.csv        original file (Windows-1252 encoded)
-  processed/faculty_clean.csv     cleaned, human-readable table
-  processed/faculty_features.csv  numeric feature matrix for ML (no identifiers)
-notebooks/
-  01_data_quality_assessment.ipynb
-  02_cleaning.ipynb
-reports/
-  scorecard_raw.csv               quality scorecard of the raw file
-  scorecard_comparison.csv        scorecard before vs after cleaning
-  figures/                        charts used in the notebooks
-src/data_quality_analysis_sis/
-  loading.py                      reads the raw CSV, renames columns
-  profiling.py                    column profile and quality scorecard
-  cleaning.py                     cleaning rules and the step-by-step pipeline
-  features.py                     scikit-learn preprocessing into a feature matrix
-tests/                            pytest tests for the cleaning rules and pipeline
-```
+## Dataset
 
-## Setup
+> `data/raw/SIS_Faculty-List.csv`
 
-The project uses [uv](https://docs.astral.sh/uv/) and Python 3.14.
+284 faculty records in 19 columns, covering employment, qualifications, courses
+taught, and professional experience. The main issues found:
+
+| Dimension | Example |
+| --- | --- |
+| **Completeness** | 59 teaching fields and 14 locations are missing |
+| **Uniqueness** | 40 records share the placeholder ID `0` |
+| **Validity** | Qualification levels are free text, and the file is Windows-1252 rather than UTF-8 |
+| **Consistency** | Stray and non-breaking spaces, mixed course-code formats |
+| **Accuracy** | 73 degrees are cut off at `Master of Business Administrat` |
+| **Timeliness** | 41 people joined after the term the file describes |
+| **Integrity** | None of the 15 line managers appear in the file |
+
+> [!IMPORTANT]
+> Several of these issues fall on the same 42 records. They have no real ID, list
+> subjects instead of course codes, and all hold doctorates. This suggests a batch
+> added from another source, which a model could learn instead of real differences
+> between staff.
+
+---
+
+## Cleaning pipeline
+
+> `src/data_quality_analysis_sis`
+
+| Stage | Module | Approach |
+| --- | --- | --- |
+| **Load** | `loading.py` | Reads the file with the correct encoding, as text, and renames the columns |
+| **Profile** | `profiling.py` | Scores the data with the same metrics before and after cleaning |
+| **Clean** | `cleaning.py` | 11 logged steps, each a plain `DataFrame -> DataFrame` function |
+| **Encode** | `features.py` | Imputes, scales, and encodes with a scikit-learn `ColumnTransformer` |
+
+No records are dropped. Imputed locations and teaching fields, invalid IDs, and
+late joiners are marked in extra columns.
 
 ```bash
-uv sync
+uv run sis-clean   # prints the step log and scorecard, writes data/processed/
 ```
 
-## Usage
+---
 
-Run the full cleaning pipeline. It writes both files in `data/processed/` and prints the step log and the scorecard:
+## Results
+
+<div align="center">
+  <img src="reports/figures/scorecard_comparison.png" alt="Data quality scorecard before and after cleaning" width="800">
+</div>
+
+| Metric | Before | After |
+| --- | --- | --- |
+| Records with all core fields populated | 62.7% | **77.8%** |
+| Qualification level in controlled list | 77.8% | **97.9%** |
+| Location in reference list | 94.4% | **100%** |
+| Text cells without stray spaces | 93.6% | **100%** |
+| IDs in the expected format | 83.5% | 83.5% |
+
+The full scorecard is in
+[`scorecard_comparison.csv`](reports/scorecard_comparison.csv). The final feature
+matrix has 284 rows and 56 numeric columns, with no missing values.
+
+**Limitations**
+
+- Some gains come from imputation: 14 locations were inferred from the line
+  manager, and 44 teaching fields were copied from the person's major.
+- The title score rises from 0% to 100% because the list of valid titles was
+  defined during cleaning.
+- 47 records still have no valid ID, which can only be fixed at source.
+- The feature matrix leaves out staff names and IDs, but its `reports_to_*` columns
+  contain line managers' names.
+- Preprocessing is fitted on the whole table. For modelling, fit it on the training
+  split only.
+
+---
+
+## Getting started
+
+### Prerequisites
+
+- **[uv](https://docs.astral.sh/uv/)** — `brew install uv` on macOS.
 
 ```bash
-uv run sis-clean
+uv sync            # everything, including Jupyter and pytest
+uv sync --no-dev   # runtime only
 ```
 
-Open the notebooks:
+### Notebooks
+
+Both notebooks are committed with their outputs, so they can be read on GitHub
+without running anything.
 
 ```bash
 uv run jupyter lab
 ```
 
-Re-run a notebook from the command line:
-
-```bash
-uv run jupyter nbconvert --to notebook --execute --inplace notebooks/02_cleaning.ipynb
-```
-
-Tests and linting:
+### Tests and linting
 
 ```bash
 uv run pytest
+uv run ruff check .
+uv run ruff format --check .
 ```
-
-```bash
-uv run ruff check . && uv run ruff format --check .
-```
-
-## Approach
-
-The scorecard in `profiling.py` measures the same metrics before and after cleaning, across completeness, uniqueness, validity, consistency, timeliness and integrity. The pipeline in `cleaning.py` runs these steps:
-
-1. Normalise text (non-breaking spaces, stray whitespace, names).
-2. Replace placeholder IDs (`"0"`), flag invalid IDs, and add a surrogate key.
-3. Drop constant columns (`Type`, `Division`).
-4. Map titles, locations and criteria to controlled vocabularies.
-5. Impute missing locations from the line manager's main campus (flagged).
-6. Parse dates, and derive tenure and a leaver flag.
-7. Map qualifications to Bachelor / Masters / Doctorate, and fix truncated values.
-8. Standardise university names.
-9. Fix typos in fields, fill missing teaching fields from the major, and group fields into disciplines.
-10. Extract course codes and counts from the courses column.
-11. Extract years of teaching and professional experience and a certification flag.
-
-`features.py` then imputes, scales and encodes the cleaned table with a `ColumnTransformer`, using one-hot, ordinal and multi-label encoding. It drops names, IDs and high-cardinality free text.
-
-Records are flagged rather than dropped. Some issues can only be fixed at source: 47 records without a valid ID, line managers missing from the file, and 41 hires from after the term in a term-201510 extract.
